@@ -1,0 +1,57 @@
+name: Bug
+description: Algo não funciona como deveria
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar. Não cole aqui texto ditado, livros ou outros conteúdos pessoais. Se precisar mostrar um erro, copie só a mensagem.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da Lalia
+      description: Veja em Geral > Sobre, ou no nome do instalador (por exemplo, 0.1.0).
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Sistema
+      description: Versão do Windows (Configurações > Sistema > Sobre).
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde aconteceu
+      options:
+        - Ditado (atalho e colagem)
+        - Leitura em voz alta
+        - Livros (audiobook)
+        - Extensão do navegador
+        - Instalação ou atualização
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria acontecer e o que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: outros
+    attributes:
+      label: Informações extras
+      description: Modelo de voz usado, mensagem de erro (só a mensagem), se o problema volta sempre.

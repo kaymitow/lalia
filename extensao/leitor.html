@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lalia Leitor: PDF e EPUB</title>
+  <link rel="stylesheet" href="src/painel.css">
+  <style>
+    main { max-width: 760px; margin: 0 auto; }
+    .texto { font-size: 17px; line-height: 1.7; }
+    .texto p { margin: 0 0 1em; }
+    .texto .frase { border-radius: 4px; }
+    .texto .frase.atual { background: color-mix(in srgb, var(--terracota) 35%, transparent); }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <svg class="marca" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M3 16h3M8 11v10M13 7v18M18 12v8M23 9v14M28 16h1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <h1>Lalia Leitor</h1>
+  </header>
+  <main>
+    <section class="cartao" aria-labelledby="t-abrir">
+      <h2 id="t-abrir">Abrir um arquivo</h2>
+      <p class="ajuda">Escolha um PDF com texto (não escaneado) ou um EPUB. O arquivo fica só no seu computador.</p>
+      <label class="campo">Arquivo
+        <input id="arquivo" type="file" accept=".pdf,.epub,application/pdf,application/epub+zip">
+      </label>
+      <p class="estado" id="estado" aria-live="polite"></p>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-texto" hidden id="cartao-texto">
+      <h2 id="t-texto">Texto</h2>
+      <div class="controles">
+        <button id="ler" type="button" class="principal">Ler em voz alta</button>
+        <button id="parar" type="button" class="secundario">Parar</button>
+      </div>
+      <div id="texto" class="texto" tabindex="0" aria-label="Texto do arquivo"></div>
+    </section>
+  </main>
+  <script src="vendor/jszip.min.js"></script>
+  <script type="module" src="src/leitor.js"></script>
+</body>
+</html>

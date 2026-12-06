@@ -1,0 +1,10 @@
+{
+  "bundle": {
+    "resources": {
+      "resources": "resources",
+      "transcribe-libs": ".",
+      "../LICENSE": "LICENSE",
+      "../LICENSE-HANDY": "LICENSE-HANDY"
+    }
+  }
+}

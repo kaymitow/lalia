@@ -1,0 +1,1976 @@
+{
+  "tray": {
+    "settings": "Settings...",
+    "checkUpdates": "Check for Updates...",
+    "copyLastTranscript": "Copy Last Transcript",
+    "unloadModel": "Unload Model",
+    "model": "Model",
+    "quit": "Quit",
+    "cancel": "Cancel",
+    "secureInputWarning": "⚠ Shortcuts blocked by Secure Input",
+    "language": "Language",
+    "autoLanguage": "Auto",
+    "otherLanguages": "Other Languages",
+    "writtenDone": "Done, I wrote it.",
+    "liaRepeat": "Sorry, I didn't catch that. Can you say it again?",
+    "liaCancelled": "Okay, cancelled.",
+    "liaShortcutBroken": "That shortcut has a step that no longer exists.",
+    "liaFirstRun": "First time for this shortcut, {desc}. May I run it?",
+    "liaFunctionOff": "That feature is turned off in the Lia settings.",
+    "liaFailed": "I couldn't: {e}.",
+    "liaCouldNot": "I couldn't do that: {e}.",
+    "liaDone": "Done.",
+    "liaOk": "Okay.",
+    "liaNotUnderstood": "I didn't understand what to do.",
+    "liaWrote": "Done, I wrote it in the field.",
+    "liaCopied": "Copied.",
+    "liaSearchOpened": "I opened the search for {busca} on {servico}.",
+    "liaOpeningSite": "Opening the site.",
+    "liaOpeningFolder": "Opening the {nome} folder.",
+    "liaOpening": "Opening {nome}.",
+    "liaTimerDone": "Time's up.",
+    "liaReminder": "Reminder: {texto}.",
+    "liaReminderSet": "Okay, I'll remind you in {tempo}.",
+    "liaReminderTitle": "Reminder",
+    "liaNoDataFolder": "there is no folder to save in",
+    "liaKeyFailed": "the key press failed",
+    "liaSystemFailed": "Windows returned an error",
+    "liaAiNoAnswer": "the AI did not answer",
+    "liaNoteSaved": "Note saved.",
+    "liaNoFile": "I couldn't find any file with that name.",
+    "liaFoundFiles": "I found {n}: {lista}.",
+    "liaRemembered": "Noted, I'll remember that.",
+    "liaCannotRemember": "I can't keep that, or it was already saved.",
+    "liaNothingInMemory": "I couldn't find that in memory.",
+    "liaForgot": "Forgotten.",
+    "liaForgotMany": "I forgot {n} things.",
+    "liaNoSelection": "I couldn't find any selected text.",
+    "liaPlaying": "Playing {titulo}.",
+    "liaSentToPlay": "I told Spotify to play {busca}.",
+    "liaPlayingOn": "Playing {busca} on {servico}.",
+    "liaClosedActive": "I closed the active program.",
+    "liaClosed": "I closed {nome}.",
+    "liaNotOpen": "I couldn't find {nome} open",
+    "liaNoProgram": "I couldn't find the program {nome}",
+    "liaNoFolder": "I couldn't find that folder",
+    "liaFolderMissing": "that folder doesn't exist",
+    "liaFolderNotAllowed": "that folder is not allowed",
+    "liaNoWindow": "I couldn't read that window",
+    "liaNeedsAi": "reading the screen needs an AI model",
+    "liaPasteFailed": "I couldn't paste into the field",
+    "liaCannotExplain": "I couldn't explain right now.",
+    "revisionNotFound": "I couldn't find {de}.",
+    "revisionReplaced": "Replaced {n}.",
+    "revisionNoWords": "I couldn't find those words.",
+    "revisionRemovedOne": "Removed 1 word.",
+    "revisionRemoved": "Removed {n} words.",
+    "revisionDeleted": "I deleted the sentence.",
+    "revisionNothingToDelete": "There is no sentence to delete.",
+    "revisionAtFirst": "This is already the first sentence.",
+    "revisionAtEnd": "No more sentences. Say done to paste.",
+    "liaOfferSearch": "Do you want me to search the internet?",
+    "liaCanI": "Should I do it?",
+    "liaDeclined": "Okay.",
+    "liaAssocFail": "I couldn't tell what to do. Can you ask another way?",
+    "liaReadingFile": "Reading the file.",
+    "liaNoFileToRead": "I couldn't find a selected or copied file, or a copied image",
+    "liaFileUnsupported": "I can't read that type of file yet",
+    "liaFileUnreadable": "I couldn't open that file",
+    "liaFileTooBig": "that file is too big",
+    "liaOcrMissing": "Windows has no text recognition for that language",
+    "liaOcrEmpty": "I couldn't find any text in that file",
+    "liaPdfFirstPages": "I read only the first {n} pages.",
+    "bookPages": "Pages {a} to {b}",
+    "bookPage": "Page {n}",
+    "bookTooManyPages": "This PDF has {n} pages, and the import limit is {max}.",
+    "bookNoText": "I couldn't find any text to read in this file.",
+    "bookOcrMissing": "Windows has no text recognition for that language.",
+    "bookOcrFailed": "I couldn't read this file. It may be password-protected or damaged.",
+    "liaFocusFailed": "Windows wouldn't bring that window to the front",
+    "liaNoWindowToMove": "I couldn't find a window to do that",
+    "liaSummaryNothing": "You have no notes today and no pending reminders.",
+    "liaSummaryNotes": "Today's notes: {lista}.",
+    "liaSummaryNoNotes": "No notes today.",
+    "liaSummaryReminders": "Reminders: {lista}.",
+    "liaSummaryNoReminders": "No pending reminders.",
+    "liaSummaryMore": "and {n} more",
+    "liaSummaryReminderAt": "{texto} at {hora}",
+    "liaSummaryTimerAt": "a timer at {hora}",
+    "liaVoiceSample": "Hi, this is how my voice sounds.",
+    "legendaAoVivo": "Live Captions",
+    "eiLia": "Hey Lia"
+  },
+  "sidebar": {
+    "label": "Sections",
+    "home": "Home",
+    "general": "General",
+    "models": "Models",
+    "advanced": "Advanced",
+    "postProcessing": "Post Process",
+    "history": "History",
+    "debug": "Debug",
+    "about": "About",
+    "limpeza": "Cleanup & AI",
+    "dicionario": "Dictionary",
+    "snippets": "Snippets",
+    "prompt": "Prompt",
+    "aparencia": "Appearance"
+  },
+  "lalia": {
+    "pastas": {
+      "titulo": "Where your files are",
+      "descricao": "Books and notes are kept in one folder that you can find in File Explorer.",
+      "atual": "Current folder",
+      "padrao": "Default folder",
+      "escolher": "Choose another folder",
+      "voltarPadrao": "Back to the default folder",
+      "abrir": "Open folder",
+      "livros": "Books",
+      "notas": "Quick notes",
+      "aviso": "When you switch folders, the books and notes already saved move to the new one.",
+      "invalida": "Could not use this folder. Choose a folder on your computer.",
+      "erroAbrir": "Could not open the folder.",
+      "ocupada": "A book is being generated right now. Wait for it to finish before switching folders."
+    },
+    "ditado": {
+      "historico": {
+        "cancelado": "Cancelled with Esc. The audio is kept: use the transcribe-again button to recover it.",
+        "corrigir": "Correct text",
+        "corrigirSalvar": "Save correction",
+        "corrigirCancelar": "Cancel",
+        "corrigirFalhou": "Could not save the correction.",
+        "sugerir": "Add \"{{palavra}}\" to the dictionary?",
+        "sugerirAdicionar": "Add",
+        "sugerirIgnorar": "Ignore",
+        "titulo": "Dictation history",
+        "descricao": "Keeps what you dictated so you can look it up and recover it later. When off, nothing is written to the database.",
+        "guardar": "Keep history",
+        "guardarDescricao": "Without history, Esc cannot recover a cancelled dictation, and paste raw and the dictionary correction only work for the last dictation. The last text is still in the tray menu, under “Copy Last Transcript”.",
+        "audio": "Keep the audio too",
+        "audioDescricao": "Lets you transcribe again from the history. With audio off, only the text is kept.",
+        "perguntaApagar": "Delete the history and the audio already saved? Starred items stay. If you keep it, everything stays as it is.",
+        "apagar": "Delete",
+        "manter": "Keep"
+      },
+      "notas": {
+        "organizar": "Organize notes with AI",
+        "organizarDescricao": "AI gives the quick note a title and tags, with front matter for Obsidian. Without an AI available, the note is saved as always."
+      },
+      "adicionar": "Add",
+      "remover": "Remove",
+      "abrirPasta": "Open folder",
+      "dicionario": {
+        "titulo": "Dictionary",
+        "aprender": "Learn with AI",
+        "aprenderDescricao": "When you correct a history item, AI checks whether the swapped part is a name or term before suggesting it. You always decide.",
+        "descricao": "Words Lalia must spell right. Under \"How it sounds\", list how the recognizer usually gets it wrong (comma-separated); under \"How to say\", how read-aloud should pronounce it.",
+        "novo": "New word or name (e.g. Kubernetes)",
+        "escrever": "Write",
+        "ouvir": "How it sounds (common mistakes)",
+        "ouvirExemplo": "cubernetes, kuber netes",
+        "falar": "How to say",
+        "falarExemplo": "koo-ber-NET-eez"
+      },
+      "snippets": {
+        "titulo": "Text shortcuts",
+        "descricao": "Say only the trigger and the whole text appears. It only applies when the sentence is the entire trigger.",
+        "gatilho": "Trigger (e.g. my email)",
+        "texto": "Text that goes in"
+      },
+      "limpeza": {
+        "titulo": "Dictation cleanup",
+        "descricao": "What happens to the text after you speak. Dictionary, snippets and voice commands apply at every level.",
+        "nivel": "Cleanup level",
+        "nenhuma": "None",
+        "leve": "Light",
+        "media": "Medium (with AI)",
+        "nenhumaDescricao": "Pastes the text as the recognizer gave it, including the \"umm\"s.",
+        "leveDescricao": "Removes hesitations and applies the rules. No AI or internet needed.",
+        "mediaDescricao": "An AI fixes punctuation and sentences. A guard checks numbers and terms; if anything changed, the light version is pasted and you are told.",
+        "comandos": "Voice commands",
+        "comandosDescricao": "\"New line\", \"period\", \"delete that\" and \"send\" (presses Enter after pasting), when they are the whole sentence.",
+        "previaAoVivo": "Show text while speaking",
+        "previaAoVivoDescricao": "Shows what is being recognized in the recording bar. The text pasted at the end does not change.",
+        "pararSilencio": "Stop after silence",
+        "pararSilencioDescricao": "Stops the recording by itself when no one speaks for this long, and pastes what was said. Needs voice detection on.",
+        "silencioDesligado": "Off",
+        "silencioSegundos": "{{n}} s",
+        "silencioMinutos": "{{n}} min",
+        "testando": "Testing...",
+        "testeOk": "Connected. {{n}} models found.",
+        "testeFalhou": "Could not connect: {{erro}}",
+        "ouvir": "Listen to dictation",
+        "ouvirDescricao": "Reads the text aloud after you dictate. Before: waits for you to say \"cola\" or \"descarta\". After: reads it as it is pasted.",
+        "traduzir": "Translate every dictation to",
+        "traduzirDescricao": "Uses the app's AI: everything you dictate comes out translated. Or say \"translate to Spanish\" at the end of a sentence for that time only. Notes, the Read panel and Prompt mode are not translated.",
+        "traduzir_nao": "Off",
+        "traduzir_en": "English",
+        "traduzir_es": "Spanish",
+        "traduzir_fr": "French",
+        "traduzir_it": "Italian",
+        "traduzir_de": "German",
+        "traduzir_pt": "Portuguese",
+        "ouvirNao": "Off",
+        "ouvirAntes": "Before pasting",
+        "ouvirDepois": "After pasting"
+      },
+      "iaLocal": {
+        "titulo": "Lalia AI on this PC (optional)",
+        "descricao": "Downloads an AI model and the llama.cpp engine, which run only on this computer. Nothing is downloaded until you click, and the app works fully without AI.",
+        "usar": "Use Lalia AI",
+        "usarDescricao": "Turns on Lalia AI in place of the server configured below (Ollama, LM Studio or key).",
+        "motor": "llama.cpp engine ({{backend}})",
+        "motorOk": "Installed",
+        "motorFalta": "Not downloaded yet",
+        "pasta": "AI folder",
+        "pastaDescricao": "Where the engine and the models live. It can be a disk with more space.",
+        "escolher": "Choose folder",
+        "baixar": "Download",
+        "baixando": "Downloading... {{pct}}%",
+        "conferindo": "Checking the file...",
+        "cancelar": "Cancel",
+        "usarModelo": "Use this one",
+        "emUso": "In use",
+        "remover": "Remove",
+        "recomendado": "Recommended",
+        "tamanho": "{{gb}} GB",
+        "ram": "Needs about {{n}} GB of RAM",
+        "licenca": "License {{licenca}}",
+        "rodando": "Running now.",
+        "parado": "Starts on first use and shuts down after 10 minutes idle.",
+        "erro": "It did not work: {{erro}}",
+        "modelos": {
+          "qwen3.5-2b": {
+            "nome": "Qwen3.5 2B",
+            "descricao": "For weak PCs. Fast, but cleans up less. Good for punctuation and simple cleanup."
+          },
+          "qwen3.5-4b": {
+            "nome": "Qwen3.5 4B",
+            "descricao": "Recommended. Good Portuguese, acceptable speed on CPU and good with a graphics card."
+          },
+          "qwen3.5-9b": {
+            "nome": "Qwen3.5 9B",
+            "descricao": "Best text in the list. Needs a lot of memory; meant for a strong graphics card."
+          }
+        }
+      },
+      "ia": {
+        "titulo": "Text AI",
+        "descricao": "Any OpenAI-compatible server. The default is local (Ollama or LM Studio): nothing leaves your computer.",
+        "url": "Server address",
+        "urlDescricao": "Ollama: http://localhost:11434/v1. LM Studio: http://localhost:1234/v1.",
+        "modelo": "Model",
+        "modeloDescricao": "The model name on the server. Use \"Test connection\" to list them.",
+        "chave": "API key (optional)",
+        "chaveDescricao": "Only for cloud services. Stored in the Windows Credential Manager, never in a settings file.",
+        "chaveGuardada": "Stored in the vault",
+        "chaveVazia": "No key",
+        "guardar": "Save",
+        "testar": "Test connection",
+        "testarIa": "Test the AI",
+        "testandoIa": "Testing the AI...",
+        "testeIaOk": "Replied in {{segundos}} s: {{resposta}}",
+        "testeIaFalhou": "Did not work: {{erro}}",
+        "estado": {
+          "pronta": "AI ready",
+          "carregando": "AI loading",
+          "desligada": "AI off",
+          "configurada": "AI set up, not used yet",
+          "falhou": "AI failed last time"
+        }
+      },
+      "atalhos": {
+        "titulo": "More shortcuts",
+        "pastaNotas": "Quick notes folder",
+        "pastaNotasDescricao": "Each note becomes a dated .md file in this folder.",
+        "escolher": "Choose folder"
+      },
+      "prompt": {
+        "titulo": "Prompt mode",
+        "descricao": "Say what you want to ask and Lalia writes the prompt in Portuguese, following the chosen recipe.",
+        "receita": "Recipe",
+        "receitaDescricao": "Each recipe is a .md file in the folder below. Edit freely.",
+        "previa": "Preview before pasting",
+        "previaDescricao": "Shows the prompt in a window for you to review. It only pastes when you confirm.",
+        "pasta": "Recipes folder",
+        "pastaDescricao": "The first line (# Name) is the title; the rest is the instruction for the AI."
+      },
+      "previa": {
+        "titulo": "Prompt ready",
+        "colar": "Paste",
+        "descartar": "Discard"
+      },
+      "animacao": {
+        "barras": "Rounded bars",
+        "circulo": "Pulsing circle",
+        "onda": "Wave line",
+        "pontinhos": "Dots",
+        "orbe": "Orb",
+        "concentricas": "Concentric waves",
+        "espelhado": "Mirrored equalizer",
+        "logo": "Lalia logo"
+      },
+      "painel": {
+        "modos": {
+          "ditado": "Dictation",
+          "prompt": "Prompt",
+          "ler": "Read",
+          "conversa": "Lia"
+        },
+        "lerIsto": "Read this",
+        "nadaSelecionado": "Nothing selected",
+        "lendo": "Reading {{atual}} of {{total}}",
+        "sintetizando": "Preparing voice...",
+        "pausar": "Pause",
+        "retomar": "Resume",
+        "parar": "Stop",
+        "velocidade": "Reading speed",
+        "escolherModo": "Choose mode (← → keys)"
+      },
+      "pendente": {
+        "titulo": "Text read, waiting",
+        "colar": "Paste",
+        "descartar": "Discard"
+      }
+    },
+    "voz": {
+      "menu": {
+        "leitor": "Reader & voice",
+        "livros": "Books",
+        "extensao": "Extension",
+        "agentes": "Agents"
+      },
+      "leitor": {
+        "motor": {
+          "titulo": "Voice engine",
+          "descricao": "The voice runs on your computer, offline, and sends your text to no one.",
+          "estado": "Status",
+          "estadoDescricao": "The engine and the voice are downloaded once, with an integrity check.",
+          "pronto": "Ready ({{backend}}). The engine only starts when you ask for a reading.",
+          "semPlataforma": "The engine package only exists for Windows x64 so far.",
+          "faltando": "The engine and the voice still need to be downloaded (about 490 MB).",
+          "baixar": "Download voice",
+          "cancelar": "Cancel download",
+          "etapa": {
+            "motor": "Downloading the engine: {{baixado}} of {{total}} MB",
+            "modelo": "Downloading the voice: {{baixado}} of {{total}} MB",
+            "conferindo": "Checking the file...",
+            "pronto": "Ready",
+            "erro": "Error"
+          },
+          "pasta": "Voice folder",
+          "pastaDescricao": "Where the engine and the model live. Default: Lalia's data folder.",
+          "escolher": "Choose folder",
+          "padrao": "Use default",
+          "backend": "Processing",
+          "backendDescricao": "Automatic uses the graphics card (Vulkan) when there is one.",
+          "backends": {
+            "auto": "Automatic",
+            "cpu": "Processor",
+            "vulkan": "Graphics card (Vulkan)"
+          },
+          "ociosidade": "Close the idle engine",
+          "ociosidadeDescricao": "Frees memory after a while without use.",
+          "nunca": "Never",
+          "minutos": "{{n}} min"
+        },
+        "ler": {
+          "titulo": "Reader",
+          "descricao": "Read a text, or the selection in any program.",
+          "placeholder": "Paste a text to listen to.",
+          "ler": "Read",
+          "selecao": "Read selection now",
+          "resumirAntes": "Summarize before reading (AI)",
+          "resumirDescricao": "For long text, the AI writes a short summary and it is read before the text. Needs a configured AI; without one, it reads straight through.",
+          "resumindo": "Summarizing the text...",
+          "selecaoAoAbrir": "Check the selection when the panel opens",
+          "selecaoAoAbrirDescricao": "With the main shortcut, reads the text selected in the current app through Windows accessibility, without pressing any key, so “Read this” is ready. When off, the selection is only read when you pick Read. Apps like Chrome and VS Code use a bit more memory when read this way.",
+          "guardar": "Save to listen later",
+          "ouvirDepois": "\"Listen later\" queue",
+          "ouvirDepoisDescricao": "Saves texts (and the selection) to listen in sequence, like a podcast. Off, the queue and its shortcuts go away and the /v1/fila API answers 403.",
+          "revisao": "Review in Read mode",
+          "revisaoDescricao": "With text selected, in the Ctrl + Space Read mode, saying “replace X with Y”, “delete this sentence” or “next” opens the review: Lalia reads sentence by sentence and you fix it by voice. Off, Read mode only reads."
+        },
+        "player": {
+          "titulo": "Player",
+          "parado": "Stopped",
+          "sintetizando": "Preparing... {{atual}} of {{total}}",
+          "lendo": "Reading {{atual}} of {{total}}",
+          "pausado": "Paused at {{atual}} of {{total}}",
+          "erro": "Error",
+          "tocar": "Resume",
+          "pausar": "Pause",
+          "parar": "Stop",
+          "pular": "Skip sentence",
+          "velocidade": "Speed",
+          "velocidadeDescricao": "From 0.5x to 2x. Applies from the next sentence."
+        },
+        "voz": {
+          "titulo": "Voice",
+          "voz": "Voice",
+          "vozDescricao": "Ready-made Portuguese voices; there is no voice cloning.",
+          "todasIncluidas": "All voices come with the model you already downloaded: there is nothing else to download.",
+          "ouvir": "Listen",
+          "amostra": "Hello! This is the voice that will read your texts aloud.",
+          "genero": {
+            "F": "Female",
+            "M": "Male"
+          },
+          "dicionario": "Speech dictionary",
+          "dicionarioDescricao": "One line per word: how it is written = how it should be spoken.",
+          "dicionarioExemplo": "Lalia = To-ada",
+          "vozes": {
+            "F1": "Female (F1)",
+            "M1": "Male (M1)"
+          }
+        }
+      },
+      "livros": {
+        "titulo": "Audiobooks",
+        "descricao": "Import a book and generate one audio file per chapter, in the background.",
+        "importar": "Import book",
+        "importando": "Importing…",
+        "arquivos": "Books, texts, PDFs and images",
+        "pastaSaida": "Books folder",
+        "vazio": "No books yet. Import EPUB, DOCX, TXT, MD, PDF, PNG or JPG.",
+        "gerados": "{{feitos}} of {{total}} ready",
+        "conferir": "Check the audio",
+        "conferirDescricao": "Transcribes each piece with the dictation model and redoes what came out wrong, up to 2 times. Slower.",
+        "salvar": "Save edits",
+        "gerar": "Generate audio",
+        "pausar": "Pause",
+        "retomar": "Resume",
+        "cancelar": "Cancel",
+        "abrirPasta": "Open folder",
+        "estado": {
+          "gerando": "Generating chapter {{capitulo}} of {{capitulos}} (sentence {{frase}} of {{frases}}). Redone: {{refeitas}}; suspect: {{suspeitas}}.",
+          "pausado": "Paused at chapter {{capitulo}} of {{capitulos}}.",
+          "pronto": "Done. Redone: {{refeitas}}; suspect: {{suspeitas}}.",
+          "cancelado": "Cancelled. Finished chapters stay in the folder.",
+          "erro": "Error"
+        },
+        "feito": "✓ ",
+        "semTitulo": "Chapter {{n}}",
+        "tituloCapitulo": "Chapter title",
+        "edicaoDescricao": "Editing a chapter deletes its audio; the others stay.",
+        "capituloDe": "Chapter {{atual}} of {{total}}",
+        "fraseDe": "Sentence {{atual}} of {{total}}",
+        "juntar": "Combine into one audio",
+        "juntando": "Combining the chapters…",
+        "juntadoTitulo": "Single audio file ready",
+        "partes": "Split into {{partes}} WAV files (the limit is 4 GB per file).",
+        "semFfmpeg": "ffmpeg not found on PATH: only the WAV, the .cue and capitulos.txt were made. Install ffmpeg to get the .m4b with chapters and cover.",
+        "vozesPersonagem": "Character voices (AI)",
+        "vozesDescricao": "The AI marks who speaks in each sentence and each character gets a fixed voice in the book. Without AI, the book uses only the chosen voice.",
+        "personagens": "Characters",
+        "personagensVazio": "No characters yet. They appear when a chapter is generated with this option on.",
+        "resumoCapitulo": "Chapter summary"
+      },
+      "extensao": {
+        "titulo": "In the browser",
+        "descricao": "Works in Chrome, Edge, Brave and other Chromium-based browsers. The extension reads pages aloud using this app.",
+        "pareada": "An extension is paired.",
+        "naoPareada": "No extension paired.",
+        "gerar": "Generate code",
+        "novoCodigo": "Generate new code",
+        "desparear": "Unpair",
+        "vale": "Valid for {{s}} s, with 5 attempts.",
+        "passo1": "Open the Lalia extension in your browser.",
+        "passo2": "Generate the code here.",
+        "passo3": "Type the 6 digits in the extension panel.",
+        "seguranca": "The connection stays on this computer. The app keeps only a fingerprint of the access, and ordinary websites cannot use it."
+      },
+      "agentes": {
+        "titulo": "Voice for agents",
+        "descricao": "Have Lalia announce aloud when a coding agent finishes or needs you.",
+        "testar": "Test",
+        "parar": "Stop",
+        "teste": "Hello, Lalia is speaking.",
+        "copiar": "Copy",
+        "copiado": "Copied",
+        "claude": "Claude Code",
+        "claudeArquivo": "In .claude/settings.json (hooks)",
+        "codex": "Codex",
+        "codexArquivo": "In ~/.codex/config.toml"
+      },
+      "fila": {
+        "titulo": "Listen later",
+        "descricao": "Texts saved to listen in sequence, like a podcast. Lalia remembers where you stopped.",
+        "vazia": "The queue is empty. Save a text from here, from the selection, from the extension, or by saying \"save this for later\".",
+        "semTitulo": "Untitled",
+        "tocar": "Play",
+        "parar": "Stop",
+        "pular": "Skip",
+        "subir": "Up",
+        "descer": "Down",
+        "remover": "Remove",
+        "ouvidoAte": "Listened up to sentence {{n}}",
+        "tocandoAgora": "Playing: {{titulo}}",
+        "guardado": "Saved to the queue.",
+        "exportar": "Join the queue into one audio file",
+        "exportarDescricao": "Creates one WAV in Documents\\Lalia\\Áudios. Long texts take a while.",
+        "exportando": "Creating the audio...",
+        "exportado": "Audio saved in {{caminho}}"
+      }
+    },
+    "app": {
+      "home": {
+        "estado": "App status",
+        "modelo": "Dictation model",
+        "voz": "Reading voice",
+        "extensao": "Browser extension",
+        "pronto": "Ready",
+        "modeloFalta": "Not downloaded",
+        "vozFalta": "Not downloaded",
+        "baixando": "Downloading…",
+        "baixarVoz": "Download the voice",
+        "escolherModelo": "Choose a model",
+        "pareada": "Paired",
+        "naoPareada": "Not paired",
+        "parear": "Pair",
+        "acoes": "Quick actions",
+        "ditar": "Dictate",
+        "ditarDesc": "Hold the shortcut and speak. The text goes where the cursor is.",
+        "ler": "Read selection",
+        "lerDesc": "Reads the selected text aloud.",
+        "nota": "Quick note",
+        "notaDesc": "Opens the notes folder. End a dictation with “note this” to save one right away.",
+        "prompt": "Prompt mode",
+        "promptDesc": "Speak and get a ready prompt to paste.",
+        "livro": "Book",
+        "livroAndamento": "{{titulo}}: {{percent}}% as audio",
+        "livroNovo": "Turn a book into audio to listen to.",
+        "extensaoAcao": "Browser extension",
+        "pareadaCurta": "Paired: read pages from the browser.",
+        "naoPareadaCurta": "Not paired with the browser yet.",
+        "semana": "This week",
+        "total": "Total",
+        "ritmo": "Words dictated in the last 7 days",
+        "ultimos": "Latest dictations",
+        "dica": "Tip",
+        "proximaDica": "Next tip",
+        "dicas": {
+          "esc": "Pressed Esc mid-dictation? The audio is kept in history: use the transcribe button to recover it.",
+          "dicionario": "Teach names and terms in the Dictionary so Lalia writes them the right way."
+        },
+        "dicaComando": "Say “{{frase}}”: {{acao}}"
+      },
+      "desinstalar": {
+        "titulo": "Uninstall Lalia",
+        "aviso": "Choose what to delete. Nothing to type, but it cannot be undone.",
+        "botao": "Uninstall Lalia…",
+        "erro": "Could not uninstall: {{erro}}",
+        "dialogo": {
+          "titulo": "Uninstall Lalia?",
+          "intro": "Check what should be deleted from your computer:",
+          "cancelar": "Cancel",
+          "confirmar": "Uninstall",
+          "apagando": "Deleting…",
+          "deixados": "These stay on your computer:",
+          "instalada": "After deleting, Lalia closes and the Windows uninstaller finishes the removal.",
+          "portatil": "Portable mode: after deleting, the program folder can be deleted by hand."
+        },
+        "resultado": {
+          "portatil": "Done. You can delete the program folder: {{pasta}}",
+          "agendados": "Some files were in use and will be deleted when Windows restarts.",
+          "falhas": "Could not delete: {{lista}}",
+          "fechar": "Close Lalia"
+        },
+        "grupos": {
+          "programa": "Program",
+          "programaDesc": "Lalia itself, caches and logs. Always removed.",
+          "modelos": "Dictation, voice and AI models",
+          "modelosDesc": "The downloaded files. This is most of the space.",
+          "configuracoes": "Settings and saved keys",
+          "configuracoesDesc": "Your choices, recipes and the keys kept in Windows Credential Manager.",
+          "historico": "History and recorded audio",
+          "historicoDesc": "Past dictations and their audio.",
+          "arquivos": "My files in Documents\\Lalia",
+          "arquivosDesc": "Audiobooks, notes and audio. Unchecked: they stay on your computer.",
+          "arquivosAviso": "Warning: this deletes your books, notes and audio, and cannot be undone."
+        }
+      }
+    },
+    "aparencia": {
+      "tema": {
+        "titulo": "Theme",
+        "descricao": "Dark, light or high contrast, with Lalia's accent colour.",
+        "contraste": "High contrast",
+        "contrasteDescricao": "Stronger text and more visible lines.",
+        "destaque": "Accent colour",
+        "destaqueDescricao": "Buttons, selections and the brand.",
+        "cores": {
+          "laranja": "Orange",
+          "azul": "Blue",
+          "verde": "Green",
+          "roxo": "Purple"
+        }
+      },
+      "texto": {
+        "titulo": "Text",
+        "descricao": "Font, size and spacing of the screens.",
+        "fonte": "Font",
+        "fonteDescricao": "The typeface you read best.",
+        "fontes": {
+          "padrao": "Windows default",
+          "legivel": "Verdana (more spaced letters)",
+          "serifada": "Georgia (serif)"
+        },
+        "tamanho": "Text size",
+        "tamanhoDescricao": "Makes the letters in every screen larger or smaller.",
+        "tamanhos": {
+          "pequeno": "Small",
+          "normal": "Normal",
+          "grande": "Large"
+        },
+        "densidade": "Density",
+        "densidadeDescricao": "How much space each row takes.",
+        "densidades": {
+          "confortavel": "Comfortable",
+          "compacta": "Compact"
+        }
+      },
+      "pilula": {
+        "titulo": "Pill",
+        "descricao": "The pill that shows up while you dictate or read.",
+        "animacao": "Animation",
+        "animacaoDescricao": "How the pill moves with your voice.",
+        "tamanho": "Pill size",
+        "tamanhoDescricao": "How big the pill appears on screen.",
+        "tamanhos": {
+          "pequena": "Small",
+          "normal": "Normal",
+          "grande": "Large"
+        },
+        "posicao": "Position",
+        "posicaoDescricao": "Where the pill appears on screen.",
+        "posicoes": {
+          "top": "At the top",
+          "bottom": "At the bottom"
+        }
+      }
+    },
+    "comandos": {
+      "titulo": "Voice commands",
+      "descricao": "Phrases Lalia understands, grouped by the Ctrl + Space mode where they work. Undo, reading and AI commands work when they are the whole utterance; AI commands act on the selected text and only work with AI on.",
+      "ligado": "Voice commands on",
+      "ligadoDescricao": "Turn off to have Lalia write exactly what you say.",
+      "semIa": "Works without AI",
+      "precisaIa": "Needs AI",
+      "frase": "Say “{{frase}}”",
+      "desc": {
+        "nova_linha": "Breaks the line.",
+        "novo_paragrafo": "Starts a new paragraph.",
+        "ponto_final": "Writes a full stop.",
+        "virgula": "Writes a comma.",
+        "ponto_interrogacao": "Writes a question mark.",
+        "ponto_exclamacao": "Writes an exclamation mark.",
+        "dois_pontos": "Writes a colon.",
+        "abre_aspas": "Opens quotes.",
+        "fecha_aspas": "Closes quotes.",
+        "abre_parenteses": "Opens parentheses.",
+        "fecha_parenteses": "Closes parentheses.",
+        "apaga_isso": "Deletes the last dictated sentence.",
+        "envia": "Presses Enter at the end of the dictation.",
+        "nova_lista": "Starts a bulleted list item (also “new item”).",
+        "travessao": "Writes a dash (—).",
+        "tudo_maiusculo": "Turns what you dictated before into capitals.",
+        "desfazer": "Undoes the last paste in the current app (like Ctrl+Z).",
+        "le_isso": "Reads the selected text aloud.",
+        "le_de_novo": "Reads the last text again.",
+        "para_de_ler": "Stops reading aloud.",
+        "mais_rapido": "Makes reading faster.",
+        "mais_devagar": "Makes reading slower.",
+        "ia_formal": "Rewrites the selected text in a formal tone.",
+        "ia_informal": "Rewrites the selected text in a casual tone.",
+        "ia_resumir": "Replaces the selected text with a summary.",
+        "ia_traduzir_ingles": "Translates the selected text into English, Spanish, French, Italian, German or Portuguese (swap the language in the phrase: \"translate to Spanish\"). Also works at the end of a dictation.",
+        "ia_corrigir_gramatica": "Fixes the grammar of the selected text.",
+        "ia_em_lista": "Turns the selected text into a list.",
+        "ia_responder_email": "Writes a reply to the selected email.",
+        "ia_explicar": "Explains the selected text aloud.",
+        "le_ultimo": "Reads the last dictation aloud.",
+        "ouvir_depois": "Saves the last dictation to the \"Listen later\" queue.",
+        "cola": "Pastes the text Lalia read and is waiting on (with \"Listen before pasting\" on).",
+        "descarta": "Discards the waiting text without pasting it."
+      },
+      "modos": {
+        "ditado": {
+          "titulo": "Dictation",
+          "descricao": "You speak and the text is pasted. These phrases work as the whole utterance or at the end of it."
+        },
+        "prompt": {
+          "titulo": "Prompt",
+          "descricao": "You say what you want to ask and a ready prompt comes out, from the chosen recipe. It has no commands of its own: just speak naturally."
+        },
+        "ler": {
+          "titulo": "Read",
+          "descricao": "Reads the selected text aloud. Saying a review request makes Lalia read sentence by sentence while you fix it."
+        },
+        "lia": {
+          "titulo": "Lia",
+          "descricao": "The voice assistant: it answers aloud and takes requests on your computer. It must be turned on in the Lia tab."
+        }
+      },
+      "extra": {
+        "anota_isso": {
+          "frase": "note this",
+          "desc": "At the end of a dictation, saves the text as a note in Documents\\Lalia\\Notas instead of pasting. “save as a note” and “make a note” work too."
+        },
+        "revisa_troca": {
+          "frase": "replace house with car",
+          "desc": "With text selected, replaces the word in the review and tells you how many it changed."
+        },
+        "revisa_tira": {
+          "frase": "remove the filler words",
+          "desc": "Removes fillers such as “you know” and “I mean” from the whole text and tells you how many it removed. “Delete the words X and Y” removes the ones you name."
+        },
+        "revisa_apaga": {
+          "frase": "delete this sentence",
+          "desc": "Deletes the current sentence of the review."
+        },
+        "revisa_proxima": {
+          "frase": "next",
+          "desc": "Goes to the next sentence. “Previous” and “repeat” work too."
+        },
+        "revisa_fim": {
+          "frase": "done",
+          "desc": "Pastes the reviewed text over the selection. “Cancel the review” gives up."
+        },
+        "lia_abre": {
+          "frase": "open Spotify",
+          "desc": "Opens a common program, site or folder."
+        },
+        "lia_fecha": {
+          "frase": "close Spotify",
+          "desc": "Closes an open program (never Lalia or the system)."
+        },
+        "lia_musica": {
+          "frase": "play Metallica on Spotify",
+          "desc": "Plays a song on the default service, or the one you name."
+        },
+        "lia_pausa": {
+          "frase": "pause the music",
+          "desc": "Pauses or resumes the media that is playing."
+        },
+        "lia_volume": {
+          "frase": "turn the volume up",
+          "desc": "Raises, lowers or mutes the volume."
+        },
+        "lia_le_isso": {
+          "frase": "read this",
+          "desc": "Reads the selected text aloud."
+        },
+        "lia_lembrete": {
+          "frase": "remind me in 10 minutes to drink water",
+          "desc": "Creates a reminder with a notice on time."
+        },
+        "lia_memoria": {
+          "frase": "remember that I live in Recife",
+          "desc": "Stores a fact for Lia to remember later. “Forget...” deletes it."
+        },
+        "lia_atalho": {
+          "frase": "study mode",
+          "desc": "Runs a voice shortcut you made in the Lia tab, with several steps."
+        },
+        "lia_reescreve": {
+          "frase": "rewrite this shorter",
+          "desc": "Rewrites, fixes or translates the selected text and pastes it back."
+        },
+        "lia_pergunta": {
+          "frase": "what is photosynthesis?",
+          "desc": "Answers aloud. Also searches the web and reads the screen."
+        }
+      }
+    },
+    "lia": {
+      "titulo": "Lia agent",
+      "descricao": "Let Lia act on your computer by voice, using a closed list of tools only. She asks \"may I?\" before changing anything, never deletes files and never sends messages: you press send. Works with the local AI; better with a key.",
+      "grupoTexto": "Text on screen",
+      "grupoTextoDica": "Paste, replace the selection and copy text (replies, continuations, emails from spoken points).",
+      "grupoTela": "Read the screen",
+      "grupoTelaDica": "\"What is in this window?\", \"summarize this page\", \"explain this error\". The window text goes to the AI you chose.",
+      "grupoPc": "Computer actions",
+      "grupoPcDica": "Open programs, sites and common folders, media and volume, reminders, notes and find a file by name.",
+      "grupoMemoria": "Memory",
+      "grupoMemoriaDica": "\"Remember that...\", \"forget...\", \"what do you remember about me?\". Stays on this computer only.",
+      "grupoAtalhos": "Your own voice shortcuts",
+      "grupoAtalhosDica": "\"When I say X, do Y and Z\", using the tools on the list.",
+      "musicaPadrao": "Music: default service",
+      "musicaPadraoDica": "Where \"play X\" plays when you do not name a service.",
+      "naoPerguntar": "Do not ask for simple actions",
+      "naoPerguntarDica": "Skips \"may I?\" when opening, playing, changing volume or creating a reminder. Pasting text and forgetting always ask. Off by default.",
+      "revisao": "Review with Lia",
+      "revisaoDica": "In Review mode, Lia suggests an improvement for each sentence and you say \"accept\", \"decline\" or \"explain\". Needs an AI.",
+      "revisaoDesligada": "Off (usual review)",
+      "revisaoLeve": "Light: errors only",
+      "revisaoProfunda": "Deep: errors and style",
+      "salvo": "Saved.",
+      "erroSalvar": "Could not save: {{motivo}}",
+      "memoria": "What Lia remembers",
+      "memoriaDica": "She does not keep passwords or long numbers. Delete anything you like; the uninstaller removes this file with the settings.",
+      "memoriaVazia": "Nothing stored yet.",
+      "apagar": "Delete",
+      "apagarTudo": "Delete all",
+      "atalhos": "Voice shortcuts",
+      "atalhosDica": "Each line is a command: \"open Spotify\", \"lower the volume\", \"paste Regards, Maria\". The first time, Lia asks for confirmation.",
+      "atalhosVazio": "No shortcuts yet.",
+      "gatilho": "When I say...",
+      "passos": "One step per line",
+      "confirmado": "Already confirmed",
+      "pedeConfirmar": "Asks for confirmation the first time",
+      "remover": "Remove",
+      "adicionar": "New shortcut",
+      "salvarAtalhos": "Save shortcuts"
+    },
+    "conversa": {
+      "titulo": "Lia",
+      "precisaIa": "Needs AI",
+      "descricao": "Ask out loud and hear the answer. Off by default. It uses the AI you chose in Dictation, so your question and the conversation go to that AI.",
+      "ativo": "Turn on Lia",
+      "interromper": "Interrupt by speaking",
+      "interromperDica": "Talk over the reply to stop Lalia and ask something else. Works best with headphones.",
+      "nomeAssistente": "Assistant name",
+      "nomeUsuario": "Your name (optional)",
+      "nomeUsuarioAjuda": "If you give your name, the assistant uses it now and then.",
+      "buscador": "Web search",
+      "buscadorNenhum": "No key (Wikipedia and the web)",
+      "buscadorBrave": "Brave Search (your key)",
+      "buscadorTavily": "Tavily (your key)",
+      "chave": "Search API key",
+      "chaveSalva": "A key is saved in the Windows vault.",
+      "chaveVazia": "No key saved.",
+      "chaveSalvar": "Save key",
+      "chaveApagar": "Remove key",
+      "aviso": "A search sends only your question to the search service, never the conversation. Sources open only when you click them.",
+      "dica": "Say \"search ...\" to look something up. Say \"write ...\" and Lalia types it where your cursor is. Select some text and say \"explain this\" or \"rewrite this\".",
+      "pesquisaLimitada": "Search works without a key: Lia reads Wikipedia and the first web page. The key is optional.",
+      "tavilyPassos": "To get a free Tavily key: 1) click the button and sign in with your Google account; 2) copy the key shown; 3) paste it here and click Save key.",
+      "tavilyAbrir": "Open the Tavily page",
+      "novaConversa": "New conversation",
+      "fontes": "Sources of the last answer",
+      "semFontes": "No sources yet.",
+      "abrirFonte": "Open in browser",
+      "semIa": "Choose an AI in Dictation first.",
+      "salvo": "Saved.",
+      "erroSalvar": "Could not save.",
+      "ociosa": "End after silence (seconds)",
+      "ociosaDica": "With nobody speaking for this long, the continuous conversation ends by itself. 0 keeps it open until you end it.",
+      "voz": "Lia's voice",
+      "vozDica": "Only Lia's answers, reminders and spoken errors use it. Reading aloud keeps the voice chosen in Reader and voice.",
+      "vozDaLeitura": "Same as reading",
+      "vozOuvir": "Listen",
+      "jeito": "Lia's manner",
+      "jeitoDica": "Changes only how she answers. She still never makes things up or pretends to have done something.",
+      "jeitos": {
+        "equilibrada": "Balanced",
+        "direta": "Direct",
+        "calorosa": "Warm"
+      },
+      "eiLia": "Hey Lia",
+      "eiLiaDica": "Say “Lia” or “Hey Lia” and your request in one go (“Lia, what time is it?”), or just the name and wait for Lia to open. The microphone stays on while this option is on. Nothing is recorded or leaves your PC."
+    },
+    "dicas": {
+      "comoUsar": "How to use",
+      "entendi": "Got it",
+      "naoMostrar": "Don't show again",
+      "ajuda": {
+        "titulo": "Usage tips",
+        "descricao": "The \"how to use\" cards show up once for each harder feature.",
+        "mostrar": "Show all tips again",
+        "feito": "The tips will show up again."
+      },
+      "painel": {
+        "titulo": "How to use the panel",
+        "p1": "Press Ctrl + Space and start talking.",
+        "p2": "Click the mode name on the pill (or use the ← → arrows) to switch: Dictation, Prompt, Read and Lia.",
+        "p3": "Dictation: end with “note this” or “save as a note” to keep a .md file instead of pasting.",
+        "p4": "Read reads the selected text (the “Read this” button) and, if you say “replace X with Y” or “next”, opens its review. Lia answers aloud and takes requests, such as rewriting the selection."
+      },
+      "conversa": {
+        "titulo": "How to use Lia",
+        "p1": "Turn on Lia here and pick an AI in Dictation.",
+        "p2": "Press Ctrl + Space, choose Lia and ask, for example, \"what is photosynthesis?\".",
+        "p3": "Say \"search ...\" to look it up online, or select some text and say \"explain this\".",
+        "p4": "Talk over the answer to interrupt it. Works best with headphones."
+      },
+      "revisao": {
+        "titulo": "How to use review in Read mode",
+        "p1": "Turn on the review below.",
+        "p2": "Select some text, press Ctrl + Space, choose Read and say a request such as \"replace house with car\". Lalia reads it sentence by sentence.",
+        "p3": "Fix it by voice: \"replace X with Y\", \"delete this sentence\", \"back one\", \"next\" or \"repeat\". It tells you what it did.",
+        "p4": "Nothing is pasted until you say \"finish the review\". \"Cancel the review\" gives up."
+      },
+      "ouvirAntes": {
+        "titulo": "How to use Listen before pasting",
+        "p1": "Under \"Listen to dictation\", choose \"Before pasting\".",
+        "p2": "Dictate as usual: Lalia reads the text aloud and waits.",
+        "p3": "Say \"paste\" to paste or \"discard\" to throw it away. The pill also has Paste and Discard buttons."
+      },
+      "ouvirDepois": {
+        "titulo": "How to use Listen later",
+        "p1": "Save a text to the queue: select it and say \"save for later listening\", or use the browser extension.",
+        "p2": "Saved texts show up here, in order. Play the queue and Lalia remembers where you stopped.",
+        "p3": "Reorder, skip or remove with each item's buttons."
+      },
+      "prompt": {
+        "titulo": "How to use Prompt mode",
+        "p1": "Press Ctrl + Space and choose Prompt.",
+        "p2": "Say what you want in any words, for example, \"make a login button with the error in red\".",
+        "p3": "Lalia writes the prompt following the chosen recipe. With preview on, you review it before pasting."
+      },
+      "comandos": {
+        "titulo": "How to use voice commands",
+        "p1": "Say the command as a whole sentence while dictating.",
+        "p2": "Punctuation and lines: \"new line\", \"period\", \"comma\".",
+        "p3": "\"Delete that\" removes the last sentence and \"send\" presses Enter after pasting.",
+        "p4": "With selected text: \"read this\" reads it aloud; \"make it formal\" and \"summarize\" use AI."
+      },
+      "extensao": {
+        "titulo": "How to use the browser extension",
+        "p1": "Install the Lalia extension in Chrome, Edge or Brave and open its panel.",
+        "p2": "Here, click Generate code and type the 6 numbers into the extension's panel.",
+        "p3": "On a page, right-click: \"Read selection with Lalia\", \"Read from here\" or \"Read this page\".",
+        "p4": "With the app paired, the extension can also save texts to Listen later."
+      },
+      "conversaContinua": {
+        "titulo": "How to use Lia",
+        "p1": "Turn on Lia here and pick an AI in Dictation.",
+        "p2": "Press Ctrl + Space, choose Lia and speak. About 1 second of silence ends your turn.",
+        "p3": "Lalia answers aloud and listens again on its own: the pill stays open showing whether it is listening, thinking or speaking.",
+        "p4": "To leave, press Ctrl + Space or Esc, say \"bye\", \"stop\" or \"end\", or stay silent.",
+        "p5": "Say \"search ...\" to look things up online, or speak over the answer to interrupt it. Works best with headphones."
+      },
+      "liaAgente": {
+        "titulo": "How to use the Lia agent",
+        "p1": "Turn on Lia and pick an AI. Here you switch each tool group on or off.",
+        "p2": "Ask by voice: \"open Spotify\", \"remind me in 10 minutes to drink water\", \"what is in this window?\". Before changing anything, Lia asks \"may I?\": answer \"yes\" or \"no\".",
+        "p3": "Say \"remember that...\" to store a fact; see and delete everything under Memory.",
+        "p4": "Create shortcuts such as \"study mode\" to run several steps at once. She never deletes files or sends messages."
+      }
+    },
+    "legenda": {
+      "titulo": "Live captions",
+      "descricao": "Shows what is said in the PC sound, like a video or a meeting, in a band at the bottom of the screen. Everything stays on the PC: nothing is recorded.",
+      "ligar": "Turn on captions",
+      "ligarDescricao": "Also from the tray. It always starts off when Lalia opens. Dictation comes first: while you dictate, the captions wait.",
+      "idioma": "Audio language",
+      "idiomaDescricao": "Automatic works for almost everything. Pick a language if the captions come out in the wrong one.",
+      "idiomaAuto": "Automatic",
+      "ouvindo": "Listening to the PC sound…",
+      "traduzir": "Translate to",
+      "traduzirDescricao": "The app's AI translates each line. If it fails or takes over 4 s, the original shows.",
+      "traduzirSemIa": "Needs an AI: pick one in Cleanup & AI. Without it, the captions stay in the original."
+    }
+  },
+  "onboarding": {
+    "customModelDescription": "Not officially supported",
+    "migration": {
+      "title": "Your models need an update",
+      "description": "Lalia now uses a newer kind of model. Download the new version to keep transcribing. Old versions will be removed.",
+      "replaces": "Replaces {{name}}",
+      "oldFormat": "Old format",
+      "failed": "Download failed",
+      "retry": "Try again",
+      "chooseAnother": "Choose a different model",
+      "download": "Download models ({{size}})",
+      "continue": "Continue"
+    },
+    "models": {
+      "small": {
+        "name": "Whisper Small",
+        "description": "Fast and fairly accurate."
+      },
+      "medium": {
+        "name": "Whisper Medium",
+        "description": "Good accuracy, medium speed"
+      },
+      "turbo": {
+        "name": "Whisper Turbo",
+        "description": "Balanced accuracy and speed."
+      },
+      "large": {
+        "name": "Whisper Large",
+        "description": "Good accuracy, but slow."
+      },
+      "breeze-asr": {
+        "name": "Breeze ASR",
+        "description": "Optimized for Taiwanese Mandarin. Code-switching support."
+      }
+    },
+    "errors": {
+      "selectModel": "Failed to select model"
+    },
+    "permissions": {
+      "microphone": {
+        "name": "Microphone",
+        "why": "So Lalia can hear you. Audio is turned into text on this computer and never uploaded."
+      },
+      "accessibility": {
+        "name": "Accessibility",
+        "why": "So your shortcut works in every app, and Lalia can type the text where your cursor is."
+      },
+      "errors": {
+        "checkFailed": "Failed to check permissions. Please try again.",
+        "requestFailed": "Failed to request permission. Please try again."
+      },
+      "titleMac": "Two permissions, then you're set",
+      "titleWindows": "One permission, then you're set",
+      "subtitleMac": "macOS asks before any app can listen or type.",
+      "subtitleWindows": "Windows asks before any app can listen.",
+      "allow": "Allow",
+      "openSettings": "Open settings",
+      "allowed": "Allowed",
+      "waiting": "Waiting",
+      "turnOnMac": "Turn on Lalia in System Settings, then come back here.",
+      "turnOnWindows": "Turn on microphone access in Windows Settings, then come back here.",
+      "hintBoth": "Allow both to continue",
+      "hintMicrophone": "Allow the microphone to continue",
+      "welcomeBack": "Welcome back. Picking up where you left off.",
+      "relaunch": "Shortcut not responding after this? <relaunch>Relaunch Lalia</relaunch> and you'll land right back here."
+    },
+    "shell": {
+      "back": "Back",
+      "continue": "Continue",
+      "progress": "Step {{step}} of {{count}}"
+    },
+    "welcome": {
+      "title": "Speak instead of typing, in any app",
+      "subtitle": "Pick the languages you will dictate in",
+      "languagesLabel": "Languages",
+      "noMatch": "No language matches “{{query}}”. Lalia's models cover about 100 languages; more are in settings.",
+      "appLanguage": "App language",
+      "menusIn": "Menus in <b>{{language}}</b>",
+      "chinese": {
+        "question": "You speak {{languages}}. Which characters should Lalia write?",
+        "label": "Chinese characters",
+        "zh-Hans": "Simplified",
+        "zh-Hant": "Taiwan",
+        "zh-HK": "Hong Kong"
+      },
+      "hint": {
+        "pickOne": "Pick at least one language",
+        "weak_one": "{{languages}}: no model hears it well yet",
+        "weak_other": "{{languages}}: no model hears these well yet"
+      }
+    },
+    "download": {
+      "checking": "Checking the download…",
+      "ready": "{{name}} is ready",
+      "failed": "Download stopped",
+      "downloading": "Downloading {{name}}",
+      "progress": "{{done}} of {{total}}",
+      "progressLeft": "{{done}} of {{total}}, {{time}} left",
+      "checkingName": "Checking {{name}}",
+      "checkingDetail": "Making sure the download is complete",
+      "stopped": "{{name}} stopped downloading",
+      "retryDetail": "Retry picks up where it stopped",
+      "retryDownload": "Retry download",
+      "cardProgress": "Downloading {{percent}}%, {{done}} of {{total}}",
+      "timeLeft": "{{time}} left",
+      "speedLeft": "{{speed}}, {{time}} left"
+    },
+    "model": {
+      "title": "Choose a speech model",
+      "subtitle": "The speech model turns your speech into text, right on this computer",
+      "label": "Speech model",
+      "lines": {
+        "recommended": "The best balance of speed and accuracy for your languages",
+        "faster": "Quicker, with a few more mistakes",
+        "accurate": "Fewest mistakes, but slower"
+      },
+      "shorts": {
+        "recommended": "Best balance for you",
+        "faster": "Quicker, a few more mistakes",
+        "accurate": "Fewest mistakes, but slower"
+      },
+      "model": "Model",
+      "showAll": "Show all {{count}} models",
+      "download": "Download {{size}}",
+      "downloadInstead": "Download {{size}} instead",
+      "pauses": "{{name}} pauses at {{percent}}%",
+      "resumeLater": "Pick it again to pick up where it left off",
+      "hint": "Downloads while you finish setup"
+    },
+    "demo": {
+      "title": "Talk in any app, with one shortcut",
+      "hold": "<0>Click where you’d type.</0> <1>Hold your shortcut and talk.</1> <2>Let go, and your words appear.</2>",
+      "tap": "<0>Click where you’d type.</0> <1>Tap your shortcut and talk.</1> <2>Tap again, and your words appear.</2>",
+      "apps": {
+        "messages": "Messages",
+        "notes": "Notes"
+      },
+      "chat": "Are you still coming tonight?",
+      "noteTitle": "Weekend plans",
+      "screenLabel": "A laptop: someone clicks into an app, presses the shortcut and talks, and the words appear where they clicked.",
+      "change": "Change",
+      "yourShortcut": "Your shortcut is",
+      "pressKeys": "Press the new keys",
+      "addKey": "Now add a key",
+      "cancel": "Cancel",
+      "tryIt": "Try it yourself"
+    },
+    "try": {
+      "title": "Give it a try!",
+      "subtitle": "Lalia's in the corner to help walk you through it",
+      "noteLabel": "Note",
+      "placeholder": "New note",
+      "hold": "Hold <keys/> and talk.",
+      "tapNext": "Now tap <keys/> once, then talk.",
+      "letGo": "Let go of <keys/> when you're done.",
+      "tapAgain": "Tap <keys/> again when you're done.",
+      "watch": "Watch the note.",
+      "changeKeys": "Change your shortcut, {{keys}}",
+      "doneHold": "High five! That's holding.",
+      "doneHoldNext": "Next, the hands-free way.",
+      "doneTap": "Up top! That's tapping.",
+      "doneTapNext": "Now try holding them while you talk.",
+      "giveFive": "You got it! Give me five",
+      "highFive": "High five",
+      "slowLine": "{{name}} took {{wait}} on this computer. <faster>Try a faster model</faster>",
+      "nothingTyped": "Hmm, nothing landed.",
+      "nothingTypedSub": "Click into the note first, then try again.",
+      "silent": "I didn't hear anything.",
+      "silentSub": "No sound came from this microphone. Try another:",
+      "noWords": "I didn't catch any words.",
+      "noWordsSub": "Try again, and say a whole sentence.",
+      "finish": "Finish",
+      "skip": "Skip",
+      "seconds": "{{value}}s"
+    },
+    "done": {
+      "title": "You're all set",
+      "subMac": "Lalia's in your menu bar now. Hold or tap <keys/> in any app to talk.",
+      "subTray": "Lalia's in your system tray now. Hold or tap <keys/> in any app to talk.",
+      "hint": "You can change these later in Settings",
+      "highFiveLabel": "High five",
+      "atLogin": "Start Lalia when I log in",
+      "finish": "Done",
+      "panel": {
+        "name": "Lalia",
+        "ready": "Ready",
+        "languages": "Languages",
+        "model": "Speech model",
+        "shortcut": "Shortcut",
+        "changeLanguages": "Change languages, {{languages}}",
+        "changeModel": "Change speech model, {{model}}"
+      }
+    },
+    "linux": {
+      "tryIt": "Not working? <guide>Linux setup guide</guide>",
+      "done": "Not working in other apps? <guide>Linux setup guide</guide>"
+    }
+  },
+  "modelTable": {
+    "tags": {
+      "preview": "Live preview",
+      "previewTitle": "Shows your words in the Live overlay while you talk, then types them when you stop",
+      "translate": "Translates",
+      "translateTitle": "Can turn what you say into English text. Turn it on in settings"
+    },
+    "rubric": {
+      "gradeTitle": "{{language}} accuracy: {{grade}}",
+      "accuracyTitle": "{{language}} accuracy",
+      "overallTitle": "Accuracy in your languages: {{grade}}",
+      "overall": "Accuracy in your languages",
+      "meaning": {
+        "A": "Very few mistakes: your words usually come out as you said them",
+        "B": "Some mistakes: expect to fix a word here and there",
+        "C": "Frequent mistakes: some details may get lost",
+        "D": "Many mistakes: expect to check and correct what it types",
+        "F": "Often unclear: much of what you say may come out wrong"
+      },
+      "unsupported": "This model doesn't understand {{language}}, so it can't type it",
+      "unrated": "This model understands {{language}}, but we haven't measured how well yet",
+      "under": "under {{max}}%",
+      "between": "{{min}} to {{max}}%",
+      "over": "{{min}}% or more",
+      "speedTitle": "Speed: {{speed}}",
+      "speedName": {
+        "0": "Very slow",
+        "1": "Slow",
+        "2": "Moderate",
+        "3": "Fast",
+        "4": "Very fast"
+      },
+      "speedMeaning": {
+        "0": "Your words appear after a long wait",
+        "1": "Your words appear after a wait",
+        "2": "Your words appear after a short wait",
+        "3": "Your words appear almost right away",
+        "4": "Your words appear right away"
+      },
+      "speedPreview": "{{meaning}}, with a live preview while you talk",
+      "untimed": "We haven't measured how fast it is yet",
+      "underSeconds": "under {{max}} s",
+      "betweenSeconds": "{{min}} to {{max}} s",
+      "overSeconds": "{{min}} s or more"
+    },
+    "roles": {
+      "recommended": "Recommended",
+      "faster": "Faster",
+      "accurate": "More accurate",
+      "fromAll": "From all models"
+    },
+    "speed": "Speed",
+    "size": "Size",
+    "accuracy": "Accuracy",
+    "search": "Search models",
+    "allLabel": "Speech models",
+    "noMatch": "Nothing matches “{{query}}”. Try a language, or a family like Whisper or Parakeet",
+    "noFilterMatch": "No models match these filters",
+    "speedUntested": "Speed not measured yet",
+    "speedWords": {
+      "0": "Very slow, words appear after a long wait",
+      "1": "Slow, words appear after a wait",
+      "2": "Moderate, words appear after a short wait",
+      "3": "Fast, words appear almost right away",
+      "4": "Very fast, words appear right away"
+    },
+    "speedWordsPreview": {
+      "0": "Very slow, with a live preview while you talk",
+      "1": "Slow, with a live preview while you talk",
+      "2": "Moderate, with a live preview while you talk",
+      "3": "Fast, with a live preview while you talk",
+      "4": "Very fast, with a live preview while you talk"
+    },
+    "missingLanguage": "Missing a language",
+    "allLanguages": "All",
+    "downloadingLine": "Downloading {{percent}}% of {{total}}",
+    "customLine": "Added from your models folder. Not graded.",
+    "legacyLine": "An older download. Not graded."
+  },
+  "languagePicker": {
+    "search": "Search languages",
+    "addAnother": "Add another",
+    "remove": "Remove {{language}}",
+    "alreadyAdded_one": "{{languages}} is already added.",
+    "alreadyAdded_other": "{{languages}} are already added."
+  },
+  "modelSelector": {
+    "custom": "Custom",
+    "streaming": "Streaming",
+    "active": "Active",
+    "noModelsAvailable": "No models available",
+    "verifying": "Verifying {{modelName}}...",
+    "verifyingGeneric": "Verifying...",
+    "downloading": "Downloading {{percentage}}%",
+    "downloadingMultiple": "Downloading {{count}} models...",
+    "modelReady": "Model Ready",
+    "loading": "Loading {{modelName}}...",
+    "loadingGeneric": "Loading...",
+    "modelError": "Model Error",
+    "modelUnloaded": "Model Unloaded",
+    "noModelDownloadRequired": "No model",
+    "downloadSpeed": "{{speed}} MB/s",
+    "lockedWhileTranscribing": "You can switch models once History finishes transcribing."
+  },
+  "settings": {
+    "modelSettings": {
+      "title": "{{model}} Settings"
+    },
+    "general": {
+      "title": "General",
+      "shortcut": {
+        "title": "Lalia Shortcuts",
+        "description": "Configure keyboard shortcuts to trigger speech-to-text recording",
+        "loading": "Loading shortcuts...",
+        "none": "No shortcuts configured",
+        "notFound": "Shortcut not found",
+        "pressKeys": "Press keys...",
+        "bindings": {
+          "transcribe": {
+            "name": "Transcribe Shortcut",
+            "description": "The keyboard shortcut to record and transcribe your voice."
+          },
+          "cancel": {
+            "name": "Cancel Shortcut",
+            "description": "The keyboard shortcut to cancel the current recording."
+          },
+          "transcribe_with_post_process": {
+            "name": "Post-Processing Hotkey",
+            "description": "Optional: A dedicated hotkey that always applies AI post-processing to your transcription."
+          },
+          "ler_selecao": {
+            "name": "Read Selection Shortcut",
+            "description": "Reads the selected text aloud in any program."
+          },
+          "parar_leitura": {
+            "name": "Stop Reading Shortcut",
+            "description": "Stops the reading aloud."
+          },
+          "lalia_prompt": {
+            "name": "Prompt Shortcut",
+            "description": "Say what you want to ask; Lalia writes a ready prompt, with a preview before pasting."
+          },
+          "lalia_colar_cru": {
+            "name": "Paste Raw Version Shortcut",
+            "description": "Pastes your last dictation as the recognizer produced it, with no dictionary or AI."
+          }
+        },
+        "errors": {
+          "set": "Failed to set shortcut: {{error}}"
+        }
+      },
+      "language": {
+        "title": "Language you speak",
+        "description": "The language of your dictation. Picking one stops the model from guessing wrong; “Several languages” lets the model guess.",
+        "searchPlaceholder": "Search languages...",
+        "noResults": "No languages found",
+        "auto": "Several languages (detect automatically)",
+        "ignored": "This model picks the language itself and sometimes gets it wrong. To lock it to your language, use Canary 1B v2 or Nemotron Streaming 3.5, which shows the text live.",
+        "autoUnavailable": {
+          "title": "Auto is disabled",
+          "oneLanguage": "Only one of your languages works with this model",
+          "undetectable": "Not available with {{languages}}",
+          "noMatch": "None of your languages work with this model"
+        },
+        "detectorMissingTitle": "Auto needs a separate download",
+        "detectorMissing": "This model can't tell which language you're speaking. Auto needs a small language detector to figure it out",
+        "stopDetectorDownload": "Stop downloading the language detector"
+      },
+      "preferredLanguages": {
+        "title": "Preferred Languages",
+        "description": "The languages you speak. Lalia uses them to recommend models.",
+        "noMatch": "No language matches “{{query}}”",
+        "weak": "No model recognizes {{languages}} well yet."
+      },
+      "shortcutActivation": {
+        "title": "Shortcut Behavior",
+        "description": "Choose how the transcribe shortcut starts and stops recording.",
+        "options": {
+          "holdOrToggle": "Auto",
+          "pushToTalk": "Hold",
+          "toggle": "Toggle"
+        },
+        "descriptions": {
+          "hold_or_toggle": "Hold to record or tap to toggle",
+          "push_to_talk": "Records while you hold the shortcut",
+          "toggle": "Tap the shortcut to start recording, tap again to stop"
+        }
+      }
+    },
+    "models": {
+      "title": "Models",
+      "changeLanguages": "Change languages",
+      "sections": {
+        "yours": "On this computer",
+        "fits": "For your languages",
+        "untested": "Untested"
+      },
+      "untestedNote": "Not tested with Lalia. They may be slower or make more mistakes.",
+      "untestedHidden_one": "{{count}} more model isn’t tuned for dictation. Search to find it.",
+      "untestedHidden_other": "{{count}} more models aren’t tuned for dictation. Search to find one.",
+      "emptyYours": "No models yet. Pick one below: it downloads, then Lalia uses it.",
+      "showMore": "Show {{count}} more",
+      "showFewer": "Show fewer",
+      "download": "Download and use",
+      "downloadingThenUse": "{{percent}}% of {{total}}, then switches",
+      "loading": "Loading…",
+      "deleteAsk": "Delete {{name}}? It frees {{size}}.",
+      "deleteAskActive": "Delete {{name}}? Lalia can’t transcribe until you pick another.",
+      "cancel": "Cancel",
+      "deleteModel": "Delete {{name}}",
+      "cancelDownload": "Stop downloading {{name}}",
+      "legend": {
+        "open": "How models are graded",
+        "accuracyNote": "For each of your languages: how many words a model got wrong in our test recordings.",
+        "speedNote": {
+          "accelerated": "How long 30 seconds of speech takes to type out on our test laptop’s graphics chip. This computer may differ.",
+          "cpu": "How long 30 seconds of speech takes to type out on our test laptop’s processor. This computer may differ."
+        },
+        "marks": "? hasn’t been measured yet. — doesn’t hear that language."
+      },
+      "retiredNotice": {
+        "title": "Old models no longer work with Lalia",
+        "description": "They're taking up {{size}} on your computer.",
+        "delete": "Delete models",
+        "deleteFailed": "Some old models couldn't be deleted. Check the log for details."
+      },
+      "rescan": {
+        "label": "Rescan",
+        "tooltip": "Rescan for models added to the models folder or Hugging Face cache outside Lalia"
+      }
+    },
+    "languages": {
+      "title": "Languages"
+    },
+    "sound": {
+      "title": "Sound",
+      "microphone": {
+        "title": "Microphone",
+        "description": "Select your preferred microphone device",
+        "placeholder": "Select microphone...",
+        "loading": "Loading..."
+      },
+      "channel": {
+        "title": "Input Channel",
+        "description": "Select which input channel to record from. Use this if your audio interface has multiple inputs.",
+        "average": "Average all channels",
+        "channel": "Channel {{n}}"
+      },
+      "audioFeedback": {
+        "label": "Audio Feedback",
+        "description": "Play sound when recording starts and stops"
+      },
+      "outputDevice": {
+        "title": "Output Device",
+        "description": "Select your preferred audio output device for feedback sounds",
+        "placeholder": "Select output device...",
+        "loading": "Loading..."
+      },
+      "volume": {
+        "title": "Volume",
+        "description": "Adjust the volume of audio feedback sounds"
+      }
+    },
+    "advanced": {
+      "groups": {
+        "app": "App",
+        "output": "Output",
+        "transcription": "Transcription",
+        "history": "History",
+        "experimental": "Experimental"
+      },
+      "experimentalToggle": {
+        "label": "Experimental Features",
+        "description": "Enable experimental features that are still in development."
+      },
+      "lazyStreamClose": {
+        "label": "Keep Mic Open Between Transcriptions",
+        "description": "Keeps the microphone stream open for 30 seconds after recording stops, reducing latency for back-to-back transcriptions. May degrade Bluetooth audio quality while active."
+      },
+      "airpodsMode": {
+        "label": "AirPods Mode",
+        "description": "Automatically switches AirPods to the Mac for transcription when an iPhone is playing audio. Without this, recordings can come back silent."
+      },
+      "acceleration": {
+        "transcribe": {
+          "title": "Hardware Acceleration",
+          "description": "Choose the hardware used for transcription. Auto uses the GPU when available and falls back to the CPU."
+        },
+        "gpuDevice": {
+          "auto": "Auto"
+        }
+      },
+      "startHidden": {
+        "label": "Start Hidden",
+        "description": "Launch to system tray without opening the window."
+      },
+      "autostart": {
+        "label": "Launch on Startup",
+        "description": "Automatically start Lalia when you log in to your computer."
+      },
+      "showTrayIcon": {
+        "label": "Show Tray Icon",
+        "description": "Display the Lalia icon in the system tray."
+      },
+      "overlay": {
+        "style": {
+          "title": "Overlay",
+          "description": "Choose the recording overlay: None hides it, Minimal shows a compact pill, Live shows transcription in real time as you speak (streaming-capable models only — look for the Streaming badge in the model picker). On Linux 'None' is recommended.",
+          "options": {
+            "none": "None",
+            "minimal": "Minimal",
+            "live": "Live"
+          }
+        },
+        "position": {
+          "title": "Overlay Position",
+          "description": "Where the overlay appears on screen during recording and transcription.",
+          "options": {
+            "bottom": "Bottom",
+            "top": "Top"
+          }
+        }
+      },
+      "pasteMethod": {
+        "title": "Paste Method",
+        "description": "Choose how text is inserted. Direct: simulates typing via system input. None: skips paste, only updates history/clipboard.",
+        "options": {
+          "clipboard": "Clipboard ({{modifier}}+V)",
+          "clipboardCtrlShiftV": "Clipboard (Ctrl+Shift+V)",
+          "clipboardShiftInsert": "Clipboard (Shift+Insert)",
+          "direct": "Direct",
+          "none": "None",
+          "externalScript": "External Script"
+        },
+        "externalScriptPlaceholder": "/path/to/your/script.sh"
+      },
+      "typingTool": {
+        "title": "Typing Tool",
+        "description": "Choose which Linux typing tool to use for Direct paste method. Auto will automatically detect and use the best available tool for your system.",
+        "options": {
+          "auto": "Auto (Recommended)"
+        }
+      },
+      "clipboardHandling": {
+        "title": "Clipboard Handling",
+        "description": "Don't Modify Clipboard preserves your current clipboard contents after transcription. Copy to Clipboard leaves the transcription result in your clipboard after pasting.",
+        "options": {
+          "dontModify": "Don't Modify Clipboard",
+          "copyToClipboard": "Copy to Clipboard"
+        }
+      },
+      "autoSubmit": {
+        "title": "Auto Submit",
+        "description": "Automatically send the selected key combination after text insertion. Cmd+Enter applies on macOS, while Windows/Linux use Super+Enter.",
+        "options": {
+          "off": "Off",
+          "enter": "Enter",
+          "cmdEnter": "Cmd+Enter",
+          "superEnter": "Super+Enter",
+          "ctrlEnter": "Ctrl+Enter"
+        }
+      },
+      "translateToEnglish": {
+        "label": "Translate to English",
+        "description": "Automatically translate speech from other languages to English during transcription."
+      },
+      "modelUnload": {
+        "title": "Unload Model",
+        "description": "Automatically free GPU/CPU memory when the model hasn't been used for the specified time",
+        "options": {
+          "never": "Never",
+          "immediately": "Immediately",
+          "min2": "After 2 minutes",
+          "min5": "After 5 minutes",
+          "min10": "After 10 minutes",
+          "min15": "After 15 minutes",
+          "hour1": "After 1 hour",
+          "sec15": "After 15 seconds (Debug)"
+        }
+      },
+      "customWords": {
+        "title": "Custom Words",
+        "description": "Help supported models recognize names and specialized terms. Fuzzy correction is currently limited to words using A–Z and numbers.",
+        "placeholder": "Add a word",
+        "add": "Add",
+        "remove": "Remove {{word}}",
+        "duplicate": "\"{{word}}\" already exists"
+      },
+      "voiceActivityDetection": {
+        "title": "Voice Activity Detection",
+        "description": "Filter silence from recordings. Streaming-capable models use a longer VAD tail; disabling VAD records raw audio."
+      },
+      "longFormChunking": {
+        "title": "Long Audio Chunking",
+        "description": "Splits long recordings at pauses before transcribing, which typically improves transcription performance. Transcribed files and long re-transcriptions are always split."
+      },
+      "languageDetection": {
+        "title": "Limit Auto to My Languages",
+        "description": "Auto only picks from your preferred languages, using a small language detector. Turn this on if Auto keeps choosing a language you don't speak",
+        "downloadHint": "Turning this on downloads a small language detector",
+        "downloadingHint": "Downloading the language detector. Turn this off to cancel"
+      },
+      "vadBackend": {
+        "title": "Voice Activity Backend",
+        "description": "Choose the detector used to filter silence. Earshot is experimental; switch back to Silero if speech is clipped or noise is retained.",
+        "options": {
+          "silero": "Silero",
+          "earshot": "Earshot"
+        }
+      },
+      "fillerWordRemoval": {
+        "title": "Remove Filler Words",
+        "description": "Removes common hesitation words from transcriptions. Turn off to keep them."
+      },
+      "chineseScript": {
+        "title": "Chinese Script",
+        "description": "Writes Mandarin and Cantonese transcriptions in Simplified characters, or in Traditional characters as written in Taiwan or Hong Kong. Other languages are left unchanged.",
+        "options": {
+          "asTranscribed": "As Transcribed",
+          "simplified": "Simplified",
+          "traditionalTw": "Traditional (Taiwan)",
+          "traditionalHk": "Traditional (Hong Kong)"
+        }
+      },
+      "updateCheck": {
+        "label": "Notify about new versions",
+        "description": "Checks GitHub at most once a day for a newer Lalia release. No data about you is sent."
+      }
+    },
+    "postProcessing": {
+      "hotkey": {
+        "title": "Hotkey"
+      },
+      "api": {
+        "title": "API",
+        "provider": {
+          "title": "Provider",
+          "description": "Select an OpenAI-compatible or Anthropic-compatible provider."
+        },
+        "apiFormat": {
+          "title": "API Format",
+          "description": "Request format expected by your custom endpoint.",
+          "options": {
+            "openai": "OpenAI Compatible (Chat Completions)",
+            "anthropic": "Anthropic Messages"
+          }
+        },
+        "appleIntelligence": {
+          "unavailable": "Apple Intelligence is not available on this device. Requires an Apple Silicon Mac running macOS Tahoe (26.0) or later with Apple Intelligence enabled in System Settings."
+        },
+        "baseUrl": {
+          "title": "Base URL",
+          "description": "API base URL for the selected provider. Only the custom provider can be edited.",
+          "placeholder": "https://api.openai.com/v1",
+          "placeholderAnthropic": "https://api.anthropic.com/v1"
+        },
+        "apiKey": {
+          "title": "API Key",
+          "description": "API key for the selected provider.",
+          "placeholder": "sk-..."
+        },
+        "model": {
+          "title": "Model",
+          "descriptionCustom": "Provide the model identifier expected by your custom endpoint.",
+          "descriptionDefault": "Choose a model exposed by the selected provider.",
+          "placeholderWithOptions": "Search or select a model",
+          "placeholderNoOptions": "Type a model name",
+          "refreshModels": "Refresh models"
+        }
+      },
+      "prompts": {
+        "title": "Prompt",
+        "selectedPrompt": {
+          "title": "Selected Prompt",
+          "description": "Select a template for refining transcriptions or create a new one. Use ${output} inside the prompt text to reference the captured transcript."
+        },
+        "noPrompts": "No prompts available",
+        "selectPrompt": "Select a prompt",
+        "createNew": "Create New Prompt",
+        "promptLabel": "Prompt Label",
+        "promptLabelPlaceholder": "Enter prompt name",
+        "promptInstructions": "Prompt Instructions",
+        "promptInstructionsPlaceholder": "Write the instructions to run after transcription. Example: Improve grammar and clarity for the following text: ${output}",
+        "promptTip": "Tip: Use <code>${output}</code> to insert the transcribed text in your prompt.",
+        "updatePrompt": "Update Prompt",
+        "deletePrompt": "Delete Prompt",
+        "createPrompt": "Create Prompt",
+        "cancel": "Cancel",
+        "selectToEdit": "Select a prompt above to view and edit its details.",
+        "createFirst": "Click 'Create New Prompt' above to create your first post-processing prompt."
+      }
+    },
+    "history": {
+      "title": "History",
+      "openFolder": "Open Recordings Folder",
+      "loading": "Loading history...",
+      "empty": "No transcriptions yet. Start recording to build your history!",
+      "copyToClipboard": "Copy transcription to clipboard",
+      "copyError": "Failed to copy transcription to clipboard.",
+      "save": "Save transcription",
+      "unsave": "Remove from saved",
+      "delete": "Delete entry",
+      "deleteError": "Failed to delete entry. Please try again.",
+      "retranscribe": "Re-transcribe",
+      "cancelTranscription": "Cancel transcription",
+      "transcribing": "Transcribing...",
+      "transcriptionFailed": "Transcription failed. You can re-transcribe using the retry icon.",
+      "notTranscribed": "Not transcribed. You can transcribe it using the retry icon.",
+      "transcribeFile": "Transcribe File",
+      "mediaFiles": "Audio and video",
+      "fileUnsupported": "Couldn't read audio from {{name}}.",
+      "transcribeFailed": "Transcription failed. Please try again.",
+      "waiting": "Waiting to transcribe",
+      "transcribingPercent": "Transcribing, {{percent}}%",
+      "readingFile": "Reading file...",
+      "showMore": "Show more",
+      "showLess": "Show less",
+      "dropTitle": "Drop to transcribe",
+      "dropDescription": "It'll show up in History."
+    },
+    "debug": {
+      "title": "Debug",
+      "logDirectory": {
+        "title": "Log Directory",
+        "description": "Location where log files are stored"
+      },
+      "logLevel": {
+        "title": "Log Level",
+        "description": "Set the verbosity of logging"
+      },
+      "liveLogs": {
+        "title": "Live Logs",
+        "description": "Stream application logs in real time to diagnose issues without opening the log file. Only logs emitted while this panel is open are shown; respects the Log Level setting above.",
+        "live": "Live",
+        "paused": "Paused",
+        "pause": "Pause",
+        "resume": "Resume",
+        "copied": "Copied",
+        "lineCount": "{{count}} lines",
+        "empty": "Waiting for logs… Entries appear here as the app emits them."
+      },
+      "onboardingPreview": {
+        "title": "Preview Onboarding",
+        "description": "Preview onboarding screens without changing permissions, models, or completion state",
+        "exitButton": "Exit Preview",
+        "choose": "Choose a screen",
+        "screens": {
+          "welcome": "Welcome",
+          "permissions": "Permissions",
+          "model": "Model",
+          "demo": "Demo",
+          "try": "Try it",
+          "done": "All set"
+        }
+      },
+      "onboardingRun": {
+        "title": "Run Onboarding",
+        "description": "Go through onboarding for real from the start: it asks for permissions, downloads models and saves your choices",
+        "button": "Start"
+      },
+      "modelMigration": {
+        "title": "Model Migration",
+        "description": "Open the old-format model update screen for real: it downloads replacements, switches models and deletes old files",
+        "button": "Open"
+      },
+      "soundTheme": {
+        "label": "Sound Theme",
+        "description": "Choose a sound theme for recording start and stop feedback"
+      },
+      "wordCorrectionThreshold": {
+        "title": "Word Correction Threshold",
+        "description": "Sensitivity for custom word corrections"
+      },
+      "historyLimit": {
+        "title": "History Limit",
+        "description": "Maximum number of history entries to keep",
+        "entries": "entries"
+      },
+      "recordingRetention": {
+        "title": "Auto-Delete Recordings",
+        "description": "Automatically delete old recordings to save space",
+        "never": "Never",
+        "preserveLimit": "Keep latest {{count}}",
+        "days3": "After 3 days",
+        "weeks2": "After 2 weeks",
+        "months3": "After 3 months",
+        "placeholder": "Select retention period..."
+      },
+      "alwaysOnMicrophone": {
+        "label": "Always-On Microphone",
+        "description": "Keep microphone active for faster response"
+      },
+      "clamshellMicrophone": {
+        "title": "Clamshell Microphone",
+        "description": "Microphone to use when laptop lid is closed"
+      },
+      "postProcessingToggle": {
+        "label": "Post Processing",
+        "description": "Enable AI-powered text refinement after transcription"
+      },
+      "muteWhileRecording": {
+        "label": "Mute While Recording",
+        "description": "Mute system audio during recording"
+      },
+      "appendTrailingSpace": {
+        "label": "Append Trailing Space",
+        "description": "Add a space after pasted transcription"
+      },
+      "keyboardImplementation": {
+        "title": "Keyboard Implementation",
+        "description": "Choose the keyboard shortcut backend.",
+        "bindingsReset": "Keyboard shortcuts were incompatible and reset to defaults"
+      },
+      "pasteDelay": {
+        "title": "Paste Delay (Before)",
+        "description": "Delay (in milliseconds) after copying text, before sending the paste keystroke. Increase if nothing gets pasted."
+      },
+      "pasteDelayAfter": {
+        "title": "Paste Delay (After)",
+        "description": "Delay (in milliseconds) after the paste keystroke, before restoring your previous clipboard. Increase if your old clipboard content is being pasted instead of the transcription."
+      },
+      "holdThreshold": {
+        "title": "Hold Threshold",
+        "description": "Auto mode only: how long (in milliseconds) the shortcut must be held before it counts as a hold instead of a tap. Lower if short holds keep leaving recording on; raise if deliberate taps get treated as holds."
+      },
+      "reliablePaste": {
+        "title": "Reliable Paste (Beta)",
+        "description": "Restore the clipboard only after the target app actually reads the transcription, instead of after a fixed delay. Intended to fix old clipboard content being pasted under system load. Requires a clipboard paste method; macOS and Windows only."
+      },
+      "recordingBuffer": {
+        "title": "Extra Recording Buffer",
+        "description": "Extra time (in milliseconds) to keep recording after you release the key, to capture trailing audio. 0 = no extra buffer."
+      },
+      "languageDetectionWindow": {
+        "title": "Language Detection Audio",
+        "description": "Seconds of speech the language detector hears. Longer is more accurate but slower."
+      },
+      "keyboardDiagnostic": {
+        "title": "Keyboard Diagnostic",
+        "description": "Checks whether keyboard events reach Lalia. Only event counts are recorded — never which keys you press.",
+        "run": "Run 10s diagnostic",
+        "running": "Listening… press your shortcut a few times (e.g. Option+Space)",
+        "secureInputLabel": "Secure Input",
+        "enabled": "enabled",
+        "disabled": "disabled",
+        "holder": "held by {{name}} (pid {{pid}})",
+        "holderUnknown": "no visible holder",
+        "keyDown": "Key down",
+        "keyUp": "Key up",
+        "flagsChanged": "Modifiers",
+        "mouse": "Mouse",
+        "verdictBlocked": "Secure Input is blocking key events — keyed shortcuts cannot work until it is resolved.",
+        "verdictSuspicious": "Modifier events arrived but no key events — something is suppressing keys even though Secure Input reports disabled. Please report this on GitHub.",
+        "verdictOk": "Key events are reaching Lalia normally.",
+        "verdictNoEvents": "No events captured — did you press any keys during the test?",
+        "failed": "Diagnostic failed: {{error}}"
+      }
+    },
+    "about": {
+      "title": "About",
+      "version": {
+        "title": "Version",
+        "description": "Current version of Lalia"
+      },
+      "appDataDirectory": {
+        "title": "App Data Directory",
+        "description": "Location where Lalia stores its data"
+      },
+      "acknowledgments": {
+        "title": "Credits",
+        "handy": {
+          "title": "Handy",
+          "details": "Lalia is an independent fork of Handy, © 2025 CJ Pais and contributors, under the MIT license. The license text ships with the app."
+        },
+        "transcribe": {
+          "title": "transcribe.cpp and ggml",
+          "details": "Speech recognition on your own computer, under the MIT license."
+        },
+        "parakeet": {
+          "title": "NVIDIA Parakeet",
+          "details": "Speech recognition models by NVIDIA, under the CC-BY-4.0 license, converted to the GGUF format."
+        }
+      },
+      "license": "Lalia is free software, distributed under the GPL-3.0 or later."
+    }
+  },
+  "footer": {},
+  "common": {
+    "playbackPosition": "Playback position",
+    "resetSetting": "Reset {{setting}} to default",
+    "loading": "Loading...",
+    "delete": "Delete",
+    "close": "Close",
+    "open": "Open",
+    "copy": "Copy",
+    "clear": "Clear",
+    "noOptionsFound": "No options found"
+  },
+  "errors": {
+    "loadDirectory": "Error loading directory: {{error}}",
+    "micPermissionDeniedTitle": "Microphone Access Denied",
+    "micPermissionDenied": {
+      "generic": "Microphone access was denied by the operating system. Please grant microphone permission in your system settings.",
+      "windows": "Enable microphone access in Settings → Privacy & security → Microphone (including desktop app access).",
+      "macos": "Grant microphone access in System Settings → Privacy & Security → Microphone.",
+      "linux": "Grant microphone access in your system's sound or privacy settings."
+    },
+    "noInputDeviceTitle": "No Microphone Found",
+    "noInputDevice": "No audio input device was detected. Please connect a microphone or headset and try again.",
+    "microphoneSilentTitle": "Microphone Is Silent",
+    "microphoneSilent": "Your microphone sent only silence. Check that it isn't muted, or choose a different microphone in Settings.",
+    "recordingFailedTitle": "Failed to Start Recording",
+    "modelLoadFailed": "Lalia couldn't load this model. Try again or choose a different one.",
+    "modelLoadFailedTitle": "Failed to Load Model",
+    "noModelSelected": "Download or select a model in Settings > Models.",
+    "noModelSelectedTitle": "No Model Selected",
+    "modelDownloadFailed": "Download failed",
+    "pasteFailedTitle": "Failed to Paste Text",
+    "pasteFailed": "Text could not be pasted into the active application.",
+    "pasteBlockedElevatedTitle": "Can't Paste into Admin Apps",
+    "pasteBlockedElevated": "The active application is running as administrator, so Lalia can't paste into it. You can copy the transcript from History.",
+    "postProcessFailedTitle": "Pasted Without Post-Processing",
+    "postProcessFailed": "Post Process didn't finish, so the transcript was pasted as is.",
+    "filePostProcessFailedTitle": "Transcribed Without Post-Processing",
+    "filePostProcessFailed": "Post Process didn't finish, so the transcript was saved as is.",
+    "fileTranscriptionFailedTitle": "File Transcription Failed",
+    "cleanupRefusedTitle": "AI Refused, Pasted Light Version",
+    "cleanupRefused": "The AI changed numbers, terms or meaning, so Lalia pasted the light cleanup instead.",
+    "aiFailedTitle": "AI Unavailable, Pasted As Is",
+    "aiFailed": "The AI did not answer, so Lalia pasted the text without it. Check Settings > Cleanup and AI.",
+    "noteSaveFailedTitle": "Could Not Save the Note",
+    "noSelectionTitle": "Nothing Selected",
+    "noSelection": "Select some text first, then use the voice command shortcut.",
+    "revisionCopiedTitle": "Revision Copied, Paste Over It",
+    "revisionCopied": "The dictation was already pasted, so the revised text went to the clipboard. Select the old text and paste over it.",
+    "aiNoAnswerTitle": "AI Didn't Answer",
+    "aiNoAnswer": "Nothing was pasted. Check the AI in Cleanup and AI.",
+    "wrongLanguageTitle": "Came Out in Another Language",
+    "wrongLanguage": "The model guessed the language and wrote in another alphabet, so nothing was pasted. To lock it to your language, switch to Canary 1B v2 or Nemotron Streaming 3.5 in Models.",
+    "transcriptionFailedTitle": "Transcription Failed",
+    "legendaFalhouTitle": "Live Captions Stopped",
+    "legendaFalhou": "The PC sound stopped reaching Lalia (the sound output changed or was turned off). Turn the captions on again.",
+    "eiLiaStoppedTitle": "Hey Lia Stopped",
+    "eiLiaStopped": "The microphone failed. To try again, turn Hey Lia off and on from the tray or in Reader & voice."
+  },
+  "notices": {
+    "errorOne": "{{n}} error",
+    "errorMany": "{{n}} errors",
+    "warningOne": "{{n}} warning",
+    "warningMany": "{{n}} warnings",
+    "errorsAndWarnings": "{{errors}}, {{warnings}}"
+  },
+  "appLanguage": {
+    "title": "Application Language",
+    "description": "Change the language of the Lalia interface"
+  },
+  "theme": {
+    "title": "Application Theme",
+    "description": "Choose whether Lalia follows your system theme or stays light or dark",
+    "options": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+  "overlay": {
+    "transcribing": "Transcribing...",
+    "processing": "Adjusting…",
+    "loadingModel": "Loading model...",
+    "listening": "Listening",
+    "starting": "Getting ready",
+    "cancel": "Cancel"
+  },
+  "secureInput": {
+    "blockedWithCulprit_one": "{{name}} may be blocking 1 shortcut",
+    "blockedWithCulprit_other": "{{name}} may be blocking {{count}} shortcuts",
+    "blockedNoCulprit_one": "macOS is temporarily blocking 1 shortcut",
+    "blockedNoCulprit_other": "macOS is temporarily blocking {{count}} shortcuts",
+    "recorderBlockedWithCulprit": "{{name}} may be blocking shortcut changes",
+    "recorderBlockedNoCulprit": "macOS is temporarily blocking shortcut changes",
+    "learnMore": "How to fix",
+    "recorderBlocked": "Can't record shortcuts right now — macOS Secure Input is blocking key events. Resolve the Secure Input warning first.",
+    "dismiss": "Dismiss"
+  },
+  "home": {
+    "title": "Speak. Lalia writes.",
+    "noShortcut": "You don't have a shortcut yet.",
+    "changeShortcut": "Change shortcut",
+    "last": "Last dictation",
+    "copy": "Copy",
+    "copied": "Copied",
+    "seeAll": "See history",
+    "empty": "Your first dictation will show up here.",
+    "loadFailed": "Couldn't read your history.",
+    "stats": "History summary",
+    "words_one": "word dictated",
+    "words_other": "words dictated",
+    "saved": "of typing saved",
+    "underMinute": "under 1 min",
+    "minutes": "{{value}} min",
+    "estimate": "Estimated from the dictations kept in your history: 40 words per minute typing, 130 speaking.",
+    "hint": {
+      "toggle": "Press to start, press again to stop. The text appears at your cursor.",
+      "push_to_talk": "Hold the shortcut and speak. Let go, and the text appears at your cursor.",
+      "hold_or_toggle": "Hold to speak, or tap to start and tap again to stop."
+    }
+  },
+  "atualizacao": {
+    "titulo": "Lalia {{versao}} is available",
+    "corpo": "You're on an older version. Download the latest one from the releases page.",
+    "abrir": "See the new version"
+  }
+}

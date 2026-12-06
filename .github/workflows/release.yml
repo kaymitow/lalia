@@ -1,0 +1,145 @@
+name: Release
+
+# Uma tag v* gera um rascunho de release com o instalador do Windows, o SHA-256
+# e o ZIP da extensão. Publicar o rascunho é um clique no GitHub.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Habilitar caminhos longos
+        shell: pwsh
+        run: |
+          New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" `
+            -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force
+          git config --system core.longpaths true
+
+      - uses: actions/checkout@v5
+
+      - name: Versão a partir da tag
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $ver = $env:TAG -replace '^v', ''
+          if ($ver -notmatch '^\d+\.\d+\.\d+$') { throw "Tag inválida: $env:TAG (use vX.Y.Z)" }
+          $utf8 = New-Object System.Text.UTF8Encoding($false)
+          # Só o primeiro "version" de cada arquivo: o da própria Lalia.
+          $conf = Get-Content src-tauri/tauri.conf.json -Raw
+          $conf = [regex]::Replace($conf, '"version": "[^"]*"', "`"version`": `"$ver`"", 1)
+          [IO.File]::WriteAllText("$PWD/src-tauri/tauri.conf.json", $conf, $utf8)
+          $pkg = Get-Content package.json -Raw
+          $pkg = [regex]::Replace($pkg, '"version": "[^"]*"', "`"version`": `"$ver`"", 1)
+          [IO.File]::WriteAllText("$PWD/package.json", $pkg, $utf8)
+          $cargo = Get-Content src-tauri/Cargo.toml -Raw
+          $cargo = [regex]::Replace($cargo, '(?m)^version = "[^"]*"', "version = `"$ver`"", 1)
+          [IO.File]::WriteAllText("$PWD/src-tauri/Cargo.toml", $cargo, $utf8)
+          Add-Content -Path $env:GITHUB_ENV -Value "VERSAO=$ver"
+          Write-Host "Versão: $ver"
+
+      - name: Habilitar caminhos longos no git
+        shell: pwsh
+        run: git config --global core.longpaths true
+
+      - name: Vulkan SDK
+        uses: humbletim/install-vulkan-sdk@v1.2
+        with:
+          version: 1.4.309.0
+          cache: true
+
+      - name: SPIRV-Headers para o build Vulkan do transcribe-cpp
+        shell: pwsh
+        run: |
+          vcpkg install spirv-headers:x64-windows
+          if ($LASTEXITCODE -ne 0) { throw "vcpkg install spirv-headers falhou" }
+          $prefix = "$env:VCPKG_INSTALLATION_ROOT/installed/x64-windows" -replace '\\','/'
+          $combined = if ($env:CMAKE_PREFIX_PATH) { "$prefix;$env:CMAKE_PREFIX_PATH" } else { $prefix }
+          Add-Content $env:GITHUB_ENV "CMAKE_PREFIX_PATH=$combined"
+
+      - name: Runtime do VC++ para embutir no instalador
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $vsRoot = & $vswhere -latest -products * -property installationPath
+          if (-not $vsRoot) { throw "vswhere não achou o Visual Studio" }
+          $versionFile = Join-Path $vsRoot "VC\Auxiliary\Build\Microsoft.VCRedistVersion.default.txt"
+          $redistVersion = (Get-Content $versionFile).Trim()
+          $archDir = Join-Path $vsRoot "VC\Redist\MSVC\$redistVersion\x64"
+          $crt = Get-ChildItem $archDir -Directory -Filter "Microsoft.VC*.CRT" | Sort-Object Name | Select-Object -Last 1
+          $omp = Get-ChildItem $archDir -Directory -Filter "Microsoft.VC*.OpenMP" | Sort-Object Name | Select-Object -Last 1
+          if (-not $crt -or -not $omp) { throw "Redist do VC++ incompleto em $archDir" }
+          $dirs = "$($crt.FullName);$($omp.FullName)"
+          Add-Content -Path $env:GITHUB_ENV -Value "HANDY_VC_REDIST_DIRS=$dirs"
+
+      - uses: oven-sh/setup-bun@v2
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+          key: windows-release
+
+      - name: Dependências do frontend
+        run: bun install --frozen-lockfile
+
+      - name: Instalador NSIS
+        run: bun run tauri build --bundles nsis
+
+      - name: Conferir e somar o instalador
+        id: arquivos
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dir = "src-tauri/target/release/bundle/nsis"
+          $exe = Get-ChildItem $dir -Filter "*-setup.exe" | Select-Object -First 1
+          if (-not $exe) { throw "Instalador não encontrado em $dir" }
+          $nome = "Lalia-$env:VERSAO-x64-setup.exe"
+          Copy-Item $exe.FullName (Join-Path $PWD $nome)
+          $hash = (Get-FileHash $nome -Algorithm SHA256).Hash.ToLower()
+          "$hash  $nome" | Out-File -FilePath "$nome.sha256" -Encoding ascii
+          Write-Host "$nome $hash"
+
+      - name: ZIP da extensão
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $stage = Join-Path $env:RUNNER_TEMP "lalia-extensao"
+          if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
+          New-Item -ItemType Directory -Path $stage | Out-Null
+          Get-ChildItem extensao -Force | Where-Object { $_.Name -notin @('test', 'package.json') } |
+            Copy-Item -Destination $stage -Recurse
+          # A versão do ZIP acompanha a tag.
+          $manifestPath = Join-Path $stage "manifest.json"
+          $manifest = Get-Content $manifestPath -Raw
+          $manifest = [regex]::Replace($manifest, '"version": "[^"]*"', "`"version`": `"$env:VERSAO`"", 1)
+          [IO.File]::WriteAllText($manifestPath, $manifest, (New-Object System.Text.UTF8Encoding($false)))
+          $zip = "lalia-extensao-$env:VERSAO.zip"
+          Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zip -Force
+          Write-Host "Criado $zip"
+
+      - name: Rascunho de release com os arquivos
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $arquivos = @(
+            "Lalia-$env:VERSAO-x64-setup.exe",
+            "Lalia-$env:VERSAO-x64-setup.exe.sha256",
+            "lalia-extensao-$env:VERSAO.zip"
+          )
+          gh release view $env:TAG *> $null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $env:TAG --draft --prerelease --title "Lalia $env:VERSAO (beta)" --generate-notes
+            if ($LASTEXITCODE -ne 0) { throw "gh release create falhou" }
+          }
+          gh release upload $env:TAG @arquivos --clobber
+          if ($LASTEXITCODE -ne 0) { throw "gh release upload falhou" }

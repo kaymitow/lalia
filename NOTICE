@@ -1,0 +1,40 @@
+Lalia
+Copyright (C) 2025-2026 Lalia contributors
+
+O código da Lalia é distribuído sob a GNU General Public License v3.0 ou
+posterior (GPL-3.0-or-later), no arquivo LICENSE.
+
+Código de origem de terceiros
+-----------------------------
+
+A Lalia é um fork do Handy (https://github.com/cjpais/Handy).
+Copyright (c) 2025 CJ Pais. Distribuído sob a licença MIT, cujo texto
+completo está em LICENSE-HANDY. Esse aviso precisa acompanhar as cópias
+do código herdado do Handy.
+
+Componentes e modelos (licença como indicada pelo catálogo do próprio app
+ou pela fonte oficial; confira a licença completa de cada um no link)
+-------------------------------------------------------------------------
+
+- transcribe.cpp (reconhecimento de fala, com ggml): MIT.
+  https://github.com/handy-computer/transcribe.cpp
+- audio.cpp (motor de voz Supertonic): Apache-2.0.
+  https://github.com/0xShug0/audio.cpp
+- llama.cpp (motor da IA local opcional): MIT.
+  https://github.com/ggml-org/llama.cpp
+- Supertonic 3 (modelo de voz, pesos baixados sob demanda): licença
+  OpenRAIL. Uso restrito pelas condições do modelo, que proíbem usos
+  específicos (por exemplo, enganar pessoas ou gerar conteúdo ilegal).
+  Leia as condições no repositório do modelo antes de usar.
+- Parakeet (NVIDIA; modelos de reconhecimento): CC-BY-4.0. Atribuição:
+  NVIDIA. https://creativecommons.org/licenses/by/4.0/
+- Qwen (modelo da IA local opcional): Apache-2.0.
+  https://github.com/QwenLM/Qwen3
+- Silero VAD (detecção de voz): MIT. https://github.com/snakers4/silero-vad
+- Whisper (modelos de reconhecimento da OpenAI): MIT.
+  https://github.com/openai/whisper
+- pdf.js (Apache-2.0) e JSZip (MIT ou GPLv3, à sua escolha), vendorizados
+  na extensão em extensao/vendor/, com os textos de licença ao lado.
+
+Os pesos dos modelos não fazem parte do repositório: o app os baixa de
+fontes públicas quando você escolhe um modelo.

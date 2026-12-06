@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Lalia Leitor",
+  "short_name": "Lalia",
+  "version": "0.1.0",
+  "description": "Lê páginas e PDFs em voz alta, em português. Grátis e offline.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "storage", "offscreen", "contextMenus", "sidePanel", "tts"],
+  "optional_host_permissions": [
+    "http://127.0.0.1:47825/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "painel.html"
+  },
+  "action": {
+    "default_title": "Lalia Leitor",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

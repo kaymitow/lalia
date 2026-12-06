@@ -1,0 +1,11 @@
+{
+  "name": "lalia-leitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Leitor da Lalia: lê páginas e PDFs em voz alta. Só leitor.",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

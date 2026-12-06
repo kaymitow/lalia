@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lalia Leitor</title>
+  <link rel="stylesheet" href="src/painel.css">
+</head>
+<body>
+  <header class="topo">
+    <svg class="marca" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M3 16h3M8 11v10M13 7v18M18 12v8M23 9v14M28 16h1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <h1>Lalia Leitor</h1>
+    <a class="link" href="leitor.html" target="_blank" rel="noopener">Abrir PDF ou EPUB</a>
+  </header>
+
+  <main>
+    <section class="cartao" aria-labelledby="t-leitura">
+      <h2 id="t-leitura">Ler</h2>
+      <div class="grupo">
+        <button id="ler-pagina" type="button">Ler página</button>
+        <button id="ler-selecao" type="button" class="secundario">Ler seleção</button>
+        <button id="ler-daqui" type="button" class="secundario">A partir daqui</button>
+      </div>
+      <p class="estado" id="progresso">Nada sendo lido.</p>
+      <p class="estado" id="estado" aria-live="polite"></p>
+      <div class="controles">
+        <button id="anterior" type="button" class="icone" aria-label="Frase anterior">&#9664;</button>
+        <button id="tocar" type="button" class="principal">Tocar</button>
+        <button id="proxima" type="button" class="icone" aria-label="Próxima frase">&#9654;</button>
+        <button id="parar" type="button" class="secundario">Parar</button>
+      </div>
+      <label class="campo">Velocidade <output id="vel-valor" for="velocidade">1x</output>
+        <input id="velocidade" type="range" min="0.5" max="4" step="0.25" value="1">
+      </label>
+      <label class="campo">Voz
+        <select id="voz"><option value="">Voz do sistema</option></select>
+      </label>
+      <button id="exportar" type="button" class="secundario">Exportar WAV (seleção ou página)</button>
+      <div class="grupo vertical">
+        <button id="resumir" type="button" class="secundario" hidden>Resumir e ler (IA do app)</button>
+        <button id="ouvir-depois" type="button" class="secundario">Ouvir depois (fila do app)</button>
+      </div>
+      <p class="estado" id="resumo-estado" aria-live="polite"></p>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-app">
+      <h2 id="t-app">Voz do app Lalia</h2>
+      <p class="ajuda">Se o app estiver aberto, pareie para ouvir com as vozes dele. O código aparece no app.</p>
+      <div class="grupo">
+        <input id="codigo" type="text" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="123456" aria-label="Código do app">
+        <button id="parear" type="button">Parear</button>
+      </div>
+      <p class="estado" id="estado-app" aria-live="polite"></p>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-traducao">
+      <h2 id="t-traducao" data-t="traducao.titulo">Tradução</h2>
+      <label class="campo linha">
+        <input id="traducao-ligada" type="checkbox">
+        <span data-t="traducao.ligar">Ler em português quando a página estiver em inglês</span>
+      </label>
+      <p class="ajuda" data-t="traducao.ajuda">Roda no seu Chrome, sem enviar texto para fora. Desligada até você ligar.</p>
+      <button id="ler-pt" type="button" class="secundario" hidden data-t="traducao.ler">Ler em português</button>
+      <p class="estado" id="traducao-estado" aria-live="polite"></p>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-ia">
+      <h2 id="t-ia">Última resposta de IA</h2>
+      <p class="ajuda">Escolha um site para liberar a leitura dele. Só pedimos acesso a esse site, quando você clicar.</p>
+      <div class="grupo vertical">
+        <button id="permitir-chatgpt" type="button" class="secundario">Permitir ChatGPT</button>
+        <button id="permitir-claude" type="button" class="secundario">Permitir Claude</button>
+        <button id="permitir-gemini" type="button" class="secundario">Permitir Gemini</button>
+      </div>
+      <button id="ouvir-ia" type="button">Ouvir última resposta</button>
+    </section>
+
+    <p class="rodape">Grátis e offline. Só lê: não envia nada para fora do seu computador.</p>
+  </main>
+
+  <script type="module" src="src/painel.js"></script>
+</body>
+</html>

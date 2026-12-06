@@ -1,0 +1,120 @@
+/* Tokens de cor: papel/noite, tinta, terracota. Raio 14px. Fonte do sistema. */
+:root {
+  --papel: #FBF7F0;
+  --tinta: #2A211A;
+  --terracota: #B8502F;
+  --texto-terracota: #FFF;
+  --cartao: #FFFFFF;
+  --linha: #E6DCCB;
+  --secundario: #F1E8D8;
+  --foco: #2A211A;
+  --raio: 14px;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --papel: #16130F;
+    --tinta: #F3EADB;
+    --terracota: #E58A63;
+    --texto-terracota: #16130F;
+    --cartao: #211C16;
+    --linha: #3A3026;
+    --secundario: #2C251D;
+    --foco: #F3EADB;
+  }
+}
+
+:root[data-theme="dark"] {
+  --papel: #16130F;
+  --tinta: #F3EADB;
+  --terracota: #E58A63;
+  --texto-terracota: #16130F;
+  --cartao: #211C16;
+  --linha: #3A3026;
+  --secundario: #2C251D;
+  --foco: #F3EADB;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px 6px;
+}
+.topo h1 { font-size: 17px; margin: 0; flex: 1; }
+.marca { width: 28px; height: 28px; color: var(--terracota); }
+.link { color: var(--terracota); font-size: 13px; }
+
+main { padding: 8px 16px 24px; display: grid; gap: 12px; }
+
+.cartao {
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+.cartao h2 { font-size: 14px; margin: 0; }
+.ajuda, .rodape { font-size: 13px; opacity: .8; margin: 0; }
+.rodape { text-align: center; }
+.estado { margin: 0; font-size: 14px; min-height: 1.4em; }
+
+.grupo { display: flex; flex-wrap: wrap; gap: 8px; }
+.grupo.vertical { flex-direction: column; }
+.controles { display: flex; gap: 8px; align-items: center; }
+
+button, select, input[type="text"] {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--linha);
+  background: var(--secundario);
+  color: var(--tinta);
+  padding: 8px 12px;
+  min-height: 40px;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.05); }
+button.principal {
+  background: var(--terracota);
+  color: var(--texto-terracota);
+  border-color: transparent;
+  flex: 1;
+  font-weight: 600;
+}
+button.icone { min-width: 44px; }
+button:disabled { opacity: .5; cursor: default; }
+
+input[type="text"] { width: 100%; letter-spacing: .15em; }
+.grupo input[type="text"] { flex: 1; min-width: 120px; }
+
+.campo { display: grid; gap: 4px; font-size: 13px; }
+.campo.linha { display: flex; align-items: center; gap: 8px; }
+[hidden] { display: none !important; }
+.campo output { color: var(--tinta); opacity: .85; }
+input[type="range"] { width: 100%; accent-color: var(--terracota); }
+
+/* foco visível em tudo que é interativo */
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+}
+
+::highlight(lalia-frase) {
+  background: color-mix(in srgb, var(--terracota) 35%, transparent);
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    name: lalia-core (Rust)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "lalia-core"
+      - name: Testes do lalia-core
+        run: cargo test --manifest-path lalia-core/Cargo.toml
+
+  extensao:
+    name: Extensão (Node)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Testes da extensão
+        working-directory: extensao
+        run: npm test
+
+  app:
+    name: App (lint, build, traduções)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: oven-sh/setup-bun@v2
+      - name: Instalar dependências
+        run: bun install --frozen-lockfile
+      - name: Lint
+        run: bun run lint
+      - name: Testes de versão e teclado
+        run: |
+          bun src/lib/atualizacao.test.ts
+          bun run test:keyboard
+      - name: Traduções
+        run: bun run check:translations
+      - name: Build do frontend
+        run: bun run build
